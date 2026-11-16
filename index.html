@@ -32,6 +32,8 @@
       </section>
 
       <section id="flashcard" class="flashcard" aria-label="Procvičovací kartička" hidden>
+        <span class="swipe-stamp swipe-stamp-know" aria-hidden="true">VÍM</span>
+        <span class="swipe-stamp swipe-stamp-unknown" aria-hidden="true">NEVÍM</span>
         <div class="card-topline">
           <div class="card-identification">
             <span id="cardNumber" class="card-number">KARTIČKA</span>
@@ -40,7 +42,7 @@
           <span id="sideBadge" class="side-badge">ZADÁNÍ</span>
         </div>
         <button id="previewButton" class="image-preview" type="button" aria-label="Zvětšit obrázek" title="Kliknutím obrázek zvětšíš">
-          <img id="cardImage" alt="Procvičovaná definice" decoding="async">
+          <img id="cardImage" alt="Procvičovaná definice" decoding="async" draggable="false">
           <span class="zoom-hint">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 5 5M10.8 8v5.6M8 10.8h5.6"/></svg>
             Zvětšit
@@ -61,22 +63,44 @@
         <p class="empty-example"><code>definition_1.png</code> + <code>definition_1_blurred.png</code></p>
       </section>
 
+      <section id="doneState" class="empty-state done-state" aria-live="polite" hidden>
+        <div class="empty-illustration" aria-hidden="true">
+          <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="27"/><path d="m28 41 8.5 8.5L53 32"/></svg>
+        </div>
+        <h2>Hotovo!</h2>
+        <p>Všechny kartičky máš označené jako „vím“.</p>
+        <button id="restartButton" class="button button-primary" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6"/><path d="M5.1 15a8 8 0 1 0 1.9-8.3L3 10"/></svg>
+          Začít znovu
+        </button>
+      </section>
+
       <div id="studyControls" class="study-controls" hidden>
+        <button id="unknownButton" class="button button-unknown" type="button" aria-keyshortcuts="ArrowLeft" title="Nevím – kartička se zařadí mezi „nevím“ (šipka ←)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          <span>Nevím</span>
+          <kbd aria-hidden="true">←</kbd>
+        </button>
         <button id="flipButton" class="button button-primary" type="button">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v6h-6M4 17v-6h6"/><path d="M6 9a7 7 0 0 1 12.2-2L20 13M4 11l1.8 6A7 7 0 0 0 18 15"/></svg>
           <span id="flipButtonText">Otočit kartu</span>
           <kbd>mezerník</kbd>
         </button>
-        <button id="nextButton" class="button button-secondary" type="button">
-          Další náhodná
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        <button id="knownButton" class="button button-known" type="button" aria-keyshortcuts="ArrowRight" title="Vím – kartička se vyřadí (šipka →)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <span>Vím</span>
+          <kbd aria-hidden="true">→</kbd>
         </button>
       </div>
 
       <div id="progressSection" class="progress-section" hidden>
-        <div class="progress-text"><span>Probráno v tomto kole</span><strong id="progressCount">0 z 0</strong></div>
-        <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
-        <p class="footer-note">Kartičky se losují bez opakování, dokud neprojdeš celé kolo. Poté se zamíchají znovu.</p>
+        <div class="progress-text">
+          <span class="stat stat-known"><i aria-hidden="true"></i>Vím <strong id="knownCount">0</strong></span>
+          <span class="stat stat-unknown"><i aria-hidden="true"></i>Nevím <strong id="unknownCount">0</strong></span>
+          <span class="stat stat-rest"><i aria-hidden="true"></i>Zbývá <strong id="restCount">0</strong></span>
+        </div>
+        <div class="progress-track" aria-hidden="true"><div id="progressKnown" class="progress-known"></div><div id="progressUnknown" class="progress-unknown"></div></div>
+        <p class="footer-note">Kartičku, kterou umíš, přetáhni doprava (→) – vyřadí se. Kterou neumíš, přetáhni doleva (←) – zařadí se mezi „nevím“ a bude se vracet, dokud ji nezvládneš.</p>
       </div>
     </main>
 
