@@ -15,9 +15,9 @@ files = [p for p in folder.iterdir() if p.is_file() and p.suffix.lower() in supp
 names = {p.name.casefold() for p in files}
 complete = []
 for path in sorted(files, key=lambda p: p.name.casefold()):
-    if re.search(r"_blurred$", path.stem, flags=re.I):
+    if re.search(r"_flipped$", path.stem, flags=re.I):
         continue
-    counterpart = f"{path.stem}_blurred{path.suffix}"
+    counterpart = f"{path.stem}_flipped{path.suffix}"
     if counterpart.casefold() in names:
         complete.append(path.name)
     else:

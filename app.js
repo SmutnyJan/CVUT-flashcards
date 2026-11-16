@@ -1,7 +1,7 @@
 /*
  * MPI kartičky – čistě lokální verze.
  * Soubor images.js obsahuje jen názvy úplných obrázků v images/.
- * Prohlížeč si vytváří cestu k verzi *_blurred se stejnou příponou.
+ * Prohlížeč si vytváří cestu k zamazané verzi *_flipped se stejnou příponou.
  * Žádný GitHub API, žádné požadavky na server, žádné nahrávání souborů.
  *
  * Hodnocení: kartička přetažená doprava („vím“, šipka →) se vyřadí, doleva („nevím“, šipka ←)
@@ -72,7 +72,7 @@ function showToast(message) {
 function loadManifest() {
   // images.js je obyčejný JS soubor, takže funguje i při otevření index.html přes file://.
   const names = Array.isArray(window.MPI_IMAGES) ? window.MPI_IMAGES : [];
-  const unique = [...new Set(names.filter((name) => typeof name === "string" && IMAGE_EXT.test(name) && !/_blurred\.[^.]+$/i.test(name)))];
+  const unique = [...new Set(names.filter((name) => typeof name === "string" && IMAGE_EXT.test(name) && !/_flipped\.[^.]+$/i.test(name)))];
   cards = unique.map((fullName) => {
     const dot = fullName.lastIndexOf(".");
     const stem = fullName.slice(0, dot);
@@ -81,7 +81,7 @@ function loadManifest() {
     return {
       displayName: stem,
       full: fileUrl(fullName),
-      blurred: fileUrl(`${stem}_blurred${ext}`),
+      blurred: fileUrl(`${stem}_flipped${ext}`),
     };
   });
   if (!cards.length) {
