@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7f8fc">
-  <meta name="description" content="Kartičky na procvičování definic z NI-MPI.">
-  <title>MPI Kartičky – procvičování definic</title>
+  <meta name="description" content="Kartičky na procvičování definic z předmětů na ČVUT.">
+  <title>ČVUT kartičky – procvičování definic</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,10 +14,11 @@
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">∈</div>
         <div>
-          <div class="brand-kicker">NI-MPI · MATEMATIKA PRO INFORMATIKU</div>
+          <div id="subjectKicker" class="brand-kicker">ČVUT kartičky</div>
           <h1>Definice na procvičení<span class="brand-dot">.</span></h1>
         </div>
       </div>
+      <nav id="subjectTabs" class="subject-tabs" aria-label="Předmět" hidden></nav>
     </header>
 
     <main>
@@ -59,7 +60,7 @@
           <svg viewBox="0 0 80 80"><rect x="12" y="16" width="56" height="48" rx="9"/><path d="M22 29h28M22 39h19M22 49h11"/><circle cx="58" cy="53" r="13"/><path d="M58 47v12M52 53h12"/></svg>
         </div>
         <h2 id="emptyTitle">Žádné kartičky</h2>
-        <p id="emptyText">Přidej dvojice do složky images/ a jejich názvy do images.js.</p>
+        <p id="emptyText">Přidej dvojice obrázků do složky předmětu v images/ a spusť update_images.py.</p>
         <p class="empty-example"><code>definition_1.png</code> + <code>definition_1_flipped.png</code></p>
       </section>
 
@@ -104,7 +105,7 @@
       </div>
     </main>
 
-    <footer class="site-footer">MPI kartičky <span aria-hidden="true">·</span> Funguje na počítači i mobilu</footer>
+    <footer class="site-footer">ČVUT kartičky <span aria-hidden="true">·</span> Funguje na počítači i mobilu</footer>
   </div>
 
   <div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-label="Zvětšený obrázek" hidden>

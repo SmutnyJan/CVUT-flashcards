@@ -1,6 +1,7 @@
 /*
- * MPI kartičky – čistě lokální verze.
- * Soubor images.js obsahuje jen názvy úplných obrázků v images/.
+ * ČVUT kartičky – čistě lokální verze.
+ * Každá podsložka images/ je jeden předmět (images/MPI/, images/HCM/, images/MPL/ …).
+ * Soubor images.js (generuje ho update_images.py) obsahuje pro každý předmět jen názvy úplných obrázků.
  * Prohlížeč si vytváří cestu k zamazané verzi *_flipped se stejnou příponou.
  * Žádný GitHub API, žádné požadavky na server, žádné nahrávání souborů.
  *
@@ -20,12 +21,16 @@ const elements = {
   progressSection: $("progressSection"), knownCount: $("knownCount"), unknownCount: $("unknownCount"),
   restCount: $("restCount"), progressKnown: $("progressKnown"), progressUnknown: $("progressUnknown"),
   doneState: $("doneState"), restartButton: $("restartButton"),
+  subjectTabs: $("subjectTabs"), subjectKicker: $("subjectKicker"),
   viewer: $("viewer"), viewerImage: $("viewerImage"), viewerTitle: $("viewerTitle"),
   viewerCanvas: $("viewerCanvas"), viewerClose: $("viewerClose"), zoomIn: $("zoomIn"),
   zoomOut: $("zoomOut"), zoomReset: $("zoomReset"), zoomLevel: $("zoomLevel"), toast: $("toast"),
 };
 
-let cards = [];
+let subjects = [];       // předměty z images.js: [{ id, cards }]
+let subjectId = null;    // právě procvičovaný předmět
+const sessions = {};     // rozpracované procvičování ostatních předmětů (drží se, dokud je stránka otevřená)
+let cards = [];          // kartičky aktuálního předmětu
 let deck = [];           // nové (ještě nezobrazené) kartičky v zamíchaném pořadí
 let unknown = [];        // seznam „nevím“
 let knownCount = 0;      // počet vyřazených kartiček („vím“)
@@ -39,6 +44,9 @@ let toastTimeout = 0;
 const IMAGE_EXT = /\.(png|jpe?g|webp|gif|avif|svg)$/i;
 const UNKNOWN_CHANCE = 0.2;
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+// Popisky předmětů v hlavičce; předmět bez popisku ukáže jen název své složky.
+const SUBJECT_TITLES = { MPI: "NI-MPI · Matematika pro informatiku" };
+const SUBJECT_STORAGE_KEY = "cvut-flashcards:subject";
 
 function shuffled(count, avoidFirst = -1) {
   const result = Array.from({ length: count }, (_, i) => i);
@@ -53,6 +61,7 @@ function shuffled(count, avoidFirst = -1) {
 }
 
 function showEmpty(title, description) {
+  elements.doneState.hidden = true;
   elements.flashcard.hidden = true;
   elements.studyControls.hidden = true;
   elements.progressSection.hidden = true;
@@ -69,30 +78,109 @@ function showToast(message) {
   toastTimeout = setTimeout(() => { elements.toast.hidden = true; }, 3700);
 }
 
+function cardsLabel(count) {
+  const word = count === 1 ? "kartička" : count >= 2 && count <= 4 ? "kartičky" : "kartiček";
+  return `${count} ${word}`;
+}
+
 function loadManifest() {
   // images.js je obyčejný JS soubor, takže funguje i při otevření index.html přes file://.
-  const names = Array.isArray(window.MPI_IMAGES) ? window.MPI_IMAGES : [];
+  const manifest = window.FLASHCARD_IMAGES && typeof window.FLASHCARD_IMAGES === "object" ? window.FLASHCARD_IMAGES : {};
+  subjects = Object.entries(manifest).map(([id, names]) => ({ id, cards: buildCards(id, Array.isArray(names) ? names : []) }));
+  renderSubjectTabs();
+  if (!subjects.length) {
+    showEmpty("Zatím žádné předměty", "Ve složce images/ vytvoř pro každý předmět podsložku (např. images/MPI/), vlož do ní obrázky a spusť update_images.py.");
+    elements.sourceLabel.textContent = `Lokální obrázky · ${cardsLabel(0)}`;
+    return;
+  }
+  const wanted = subjectFromHash() || storedSubject();
+  const initial = subjects.find((subject) => subject.id === wanted) || subjects.find((subject) => subject.cards.length) || subjects[0];
+  selectSubject(initial.id);
+}
+
+function buildCards(subject, names) {
   const unique = [...new Set(names.filter((name) => typeof name === "string" && IMAGE_EXT.test(name) && !/_flipped\.[^.]+$/i.test(name)))];
-  cards = unique.map((fullName) => {
+  const fileUrl = (filename) => `images/${encodeURIComponent(subject)}/${encodeURIComponent(filename)}`;
+  return unique.map((fullName) => {
     const dot = fullName.lastIndexOf(".");
     const stem = fullName.slice(0, dot);
     const ext = fullName.slice(dot);
-    const fileUrl = (filename) => `images/${encodeURIComponent(filename)}`;
     return {
       displayName: stem,
       full: fileUrl(fullName),
       blurred: fileUrl(`${stem}_flipped${ext}`),
     };
   });
+}
+
+function renderSubjectTabs() {
+  elements.subjectTabs.hidden = subjects.length < 2;
+  elements.subjectTabs.replaceChildren(...subjects.map(({ id, cards: subjectCards }) => {
+    const tab = document.createElement("button");
+    tab.type = "button";
+    tab.className = "subject-tab";
+    tab.dataset.subject = id;
+    tab.setAttribute("aria-pressed", "false");
+    tab.setAttribute("aria-label", `${id} – ${cardsLabel(subjectCards.length)}`);
+    const count = document.createElement("span");
+    count.className = "subject-count";
+    count.textContent = subjectCards.length;
+    tab.append(id, count);
+    tab.addEventListener("click", () => selectSubject(id));
+    return tab;
+  }));
+}
+
+function selectSubject(id) {
+  const next = subjects.find((subject) => subject.id === id);
+  if (!next || busy || next.id === subjectId) return;
+  // Rozpracované procvičování předmětu, ze kterého odcházíme, si schováme na později.
+  if (subjectId && cards.length) sessions[subjectId] = { deck, unknown, knownCount, cardIndex, lastIndex, fromUnknown, reviewOnly, isRevealed };
+  subjectId = next.id;
+  cards = next.cards;
+  resetCardMotion();
+  rememberSubject();
+  for (const tab of elements.subjectTabs.querySelectorAll(".subject-tab")) tab.setAttribute("aria-pressed", String(tab.dataset.subject === subjectId));
+  elements.subjectKicker.textContent = SUBJECT_TITLES[subjectId] || subjectId;
+  document.title = `${subjectId} kartičky – procvičování definic`;
+  elements.sourceLabel.textContent = `Lokální obrázky · ${cardsLabel(cards.length)}`;
+  elements.sourceInfo.classList.toggle("ready", cards.length > 0);
   if (!cards.length) {
-    showEmpty("Zatím žádné kartičky", "Vlož obrázky do složky images/ a do images.js napiš názvy úplných obrázků. Můžeš také spustit update_images.py pro automatické vytvoření seznamu.");
-    elements.sourceLabel.textContent = "Lokální obrázky · 0 kartiček";
+    showEmpty("Zatím žádné kartičky", `Vlož obrázky do složky images/${subjectId}/ a spusť update_images.py, který je zapíše do images.js.`);
     return;
   }
-  elements.sourceLabel.textContent = `Lokální obrázky · ${cards.length} kartiček`;
-  elements.sourceInfo.classList.add("ready");
   elements.emptyState.hidden = true;
-  startSession();
+  const saved = sessions[subjectId];
+  if (!saved) { lastIndex = -1; startSession(); return; }
+  ({ deck, unknown, knownCount, cardIndex, lastIndex, fromUnknown, reviewOnly, isRevealed } = saved);
+  if (cardIndex < 0) { showDone(); return; }
+  showStudyView();
+  renderCard();
+}
+
+function subjectFromHash() {
+  let wanted = "";
+  try { wanted = decodeURIComponent(location.hash.slice(1)).toLowerCase(); } catch { /* neplatný hash */ }
+  return subjects.find((subject) => subject.id.toLowerCase() === wanted)?.id;
+}
+function storedSubject() {
+  try { return localStorage.getItem(SUBJECT_STORAGE_KEY); } catch { return null; }
+}
+function rememberSubject() {
+  try { localStorage.setItem(SUBJECT_STORAGE_KEY, subjectId); } catch { /* úložiště není dostupné */ }
+  try {
+    // URL se skládá z aktuální adresy, aby ji nerozhodila případná značka <base>.
+    const url = new URL(location.href);
+    url.hash = subjectId;
+    history.replaceState(null, "", url);
+  } catch { /* např. omezení u file:// */ }
+}
+
+function showStudyView() {
+  elements.doneState.hidden = true;
+  elements.flashcard.hidden = false;
+  elements.studyControls.hidden = false;
+  elements.progressSection.hidden = false;
 }
 
 function startSession() {
@@ -101,10 +189,7 @@ function startSession() {
   knownCount = 0;
   reviewOnly = false;
   cardIndex = -1;
-  elements.doneState.hidden = true;
-  elements.flashcard.hidden = false;
-  elements.studyControls.hidden = false;
-  elements.progressSection.hidden = false;
+  showStudyView();
   nextCard();
 }
 
@@ -164,6 +249,7 @@ function showDone() {
   elements.flashcard.hidden = true;
   elements.studyControls.hidden = true;
   elements.doneState.hidden = false;
+  elements.progressSection.hidden = false;
   renderProgress();
   if (hadFocus) elements.restartButton.focus();
 }
@@ -403,6 +489,7 @@ elements.knownButton.addEventListener("click", () => answer(true));
 elements.unknownButton.addEventListener("click", () => answer(false));
 elements.restartButton.addEventListener("click", () => { startSession(); flyIn(); elements.flipButton.focus(); });
 elements.previewButton.addEventListener("click", openViewer);
+window.addEventListener("hashchange", () => { const id = subjectFromHash(); if (id) selectSubject(id); });
 elements.cardImage.addEventListener("error", () => showToast("Obrázek chybí. Zkontroluj názvy souborů v images/ a images.js."));
 document.addEventListener("keydown", (event) => {
   if (!elements.viewer.hidden) {
