@@ -1,9 +1,11 @@
 /*
- * ČVUT kartičky – čistě lokální verze.
- * Každá podsložka images/ je jeden předmět (images/MPI/, images/HCM/, images/MPL/ …).
- * Soubor images.js (generuje ho update_images.py) obsahuje pro každý předmět jen názvy úplných obrázků.
- * Prohlížeč si vytváří cestu k zamazané verzi *_flipped se stejnou příponou.
- * Žádný GitHub API, žádné požadavky na server, žádné nahrávání souborů.
+ * ČVUT kartičky – statická stránka bez backendu.
+ * Každá podsložka Flashcards/ je jeden předmět (Flashcards/MPI/, Flashcards/HCM/ …) a obsahuje:
+ *   images/          obrázkové kartičky nazev.png (řešení) + nazev_flipped.png (zamazané zadání);
+ *                    jejich seznam je v images.js, který generuje update_images.py,
+ *   flashcards.json  textové kartičky {"flashcards": [{"question": "…", "answer": "…"}]};
+ *                    stránka si je načítá sama, proto se při otevření z disku (file://) nenačtou.
+ * Obrázkové i textové kartičky předmětu se procvičují společně v jednom balíčku.
  *
  * Hodnocení: kartička přetažená doprava („vím“, šipka →) se vyřadí, doleva („nevím“, šipka ←)
  * se zařadí do seznamu „nevím“. Další kartička se se šancí 20 % vybere náhodně ze seznamu „nevím“,
@@ -22,12 +24,14 @@ const elements = {
   restCount: $("restCount"), progressKnown: $("progressKnown"), progressUnknown: $("progressUnknown"),
   doneState: $("doneState"), restartButton: $("restartButton"),
   subjectTabs: $("subjectTabs"), subjectKicker: $("subjectKicker"),
+  textPanel: $("textPanel"), textQuestion: $("textQuestion"), textAnswer: $("textAnswer"),
+  cardImageTip: $("cardImageTip"), emptyExample: $("emptyExample"),
   viewer: $("viewer"), viewerImage: $("viewerImage"), viewerTitle: $("viewerTitle"),
   viewerCanvas: $("viewerCanvas"), viewerClose: $("viewerClose"), zoomIn: $("zoomIn"),
   zoomOut: $("zoomOut"), zoomReset: $("zoomReset"), zoomLevel: $("zoomLevel"), toast: $("toast"),
 };
 
-let subjects = [];       // předměty z images.js: [{ id, cards }]
+let subjects = [];       // předměty: [{ id, cards }], kartičky jsou { type: "image" | "text", … }
 let subjectId = null;    // právě procvičovaný předmět
 const sessions = {};     // rozpracované procvičování ostatních předmětů (drží se, dokud je stránka otevřená)
 let cards = [];          // kartičky aktuálního předmětu
@@ -68,14 +72,15 @@ function showEmpty(title, description) {
   elements.emptyState.hidden = false;
   elements.emptyTitle.textContent = title;
   elements.emptyText.textContent = description;
+  elements.emptyExample.hidden = false;
   elements.counterLabel.textContent = "0 / 0";
 }
 
-function showToast(message) {
+function showToast(message, duration = 3700) {
   clearTimeout(toastTimeout);
   elements.toast.textContent = message;
   elements.toast.hidden = false;
-  toastTimeout = setTimeout(() => { elements.toast.hidden = true; }, 3700);
+  toastTimeout = setTimeout(() => { elements.toast.hidden = true; }, duration);
 }
 
 function cardsLabel(count) {
@@ -83,34 +88,73 @@ function cardsLabel(count) {
   return `${count} ${word}`;
 }
 
-function loadManifest() {
-  // images.js je obyčejný JS soubor, takže funguje i při otevření index.html přes file://.
+async function loadManifest() {
+  // Předměty a obrázky jsou v images.js (obyčejný JS soubor), textové kartičky ve flashcards.json.
   const manifest = window.FLASHCARD_IMAGES && typeof window.FLASHCARD_IMAGES === "object" ? window.FLASHCARD_IMAGES : {};
-  subjects = Object.entries(manifest).map(([id, names]) => ({ id, cards: buildCards(id, Array.isArray(names) ? names : []) }));
+  const ids = Object.keys(manifest);
+  const problems = [];
+  const textCards = await Promise.all(ids.map((id) => loadTextCards(id, problems)));
+  subjects = ids.map((id, i) => ({
+    id,
+    cards: [...buildImageCards(id, Array.isArray(manifest[id]) ? manifest[id] : []), ...textCards[i]],
+  }));
+  if (location.protocol === "file:" && ids.length) {
+    problems.unshift("Při otevření z disku se textové kartičky (flashcards.json) nenačtou – otevři aplikaci přes GitHub Pages nebo lokální server.");
+  }
+  if (problems.length) showToast(problems.join(" "), 10000);
   renderSubjectTabs();
   if (!subjects.length) {
-    showEmpty("Zatím žádné předměty", "Ve složce images/ vytvoř pro každý předmět podsložku (např. images/MPI/), vlož do ní obrázky a spusť update_images.py.");
-    elements.sourceLabel.textContent = `Lokální obrázky · ${cardsLabel(0)}`;
+    showEmpty("Zatím žádné předměty", "Ve složce Flashcards/ vytvoř pro každý předmět podsložku (např. Flashcards/MPI/) s obrázky v images/ nebo kartičkami ve flashcards.json a spusť update_images.py.");
+    elements.sourceLabel.textContent = cardsLabel(0);
     return;
   }
+  // Předmět z adresy nebo naposledy zvolený, napoprvé ten s nejvíc kartičkami.
   const wanted = subjectFromHash() || storedSubject();
-  const initial = subjects.find((subject) => subject.id === wanted) || subjects.find((subject) => subject.cards.length) || subjects[0];
+  const initial = subjects.find((subject) => subject.id === wanted)
+    || subjects.reduce((best, subject) => (subject.cards.length > best.cards.length ? subject : best));
   selectSubject(initial.id);
 }
 
-function buildCards(subject, names) {
+function buildImageCards(subject, names) {
   const unique = [...new Set(names.filter((name) => typeof name === "string" && IMAGE_EXT.test(name) && !/_flipped\.[^.]+$/i.test(name)))];
-  const fileUrl = (filename) => `images/${encodeURIComponent(subject)}/${encodeURIComponent(filename)}`;
+  const fileUrl = (filename) => `Flashcards/${encodeURIComponent(subject)}/images/${encodeURIComponent(filename)}`;
   return unique.map((fullName) => {
     const dot = fullName.lastIndexOf(".");
     const stem = fullName.slice(0, dot);
     const ext = fullName.slice(dot);
     return {
+      type: "image",
       displayName: stem,
       full: fileUrl(fullName),
       blurred: fileUrl(`${stem}_flipped${ext}`),
     };
   });
+}
+
+// Textové kartičky z Flashcards/<předmět>/flashcards.json. Načítají se pokaždé čerstvé, takže po úpravě
+// souboru stačí stránku obnovit. Předmět bez souboru (404) prostě nemá textové kartičky.
+async function loadTextCards(subject, problems) {
+  if (location.protocol === "file:") return []; // prohlížeč stránce z disku načítat soubory nedovolí
+  const path = `Flashcards/${subject}/flashcards.json`;
+  let data;
+  try {
+    const response = await fetch(`Flashcards/${encodeURIComponent(subject)}/flashcards.json`, { cache: "no-cache" });
+    if (response.status === 404) return [];
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    data = await response.json();
+  } catch (error) {
+    problems.push(`Chyba v ${path}: ${error.message}`);
+    return [];
+  }
+  const list = Array.isArray(data?.flashcards) ? data.flashcards : null;
+  if (!list) {
+    problems.push(`Chyba v ${path}: chybí seznam „flashcards“.`);
+    return [];
+  }
+  const valid = list.filter((item) => typeof item?.question === "string" && item.question.trim()
+    && typeof item.answer === "string" && item.answer.trim());
+  if (valid.length < list.length) problems.push(`${path}: ${list.length - valid.length}× chybí otázka nebo odpověď, přeskočeno.`);
+  return valid.map((item) => ({ type: "text", question: item.question.trim(), answer: item.answer.trim() }));
 }
 
 function renderSubjectTabs() {
@@ -143,10 +187,11 @@ function selectSubject(id) {
   for (const tab of elements.subjectTabs.querySelectorAll(".subject-tab")) tab.setAttribute("aria-pressed", String(tab.dataset.subject === subjectId));
   elements.subjectKicker.textContent = SUBJECT_TITLES[subjectId] || subjectId;
   document.title = `${subjectId} kartičky – procvičování definic`;
-  elements.sourceLabel.textContent = `Lokální obrázky · ${cardsLabel(cards.length)}`;
+  const textCount = cards.filter((card) => card.type === "text").length;
+  elements.sourceLabel.textContent = `${cardsLabel(cards.length)} · obrázky ${cards.length - textCount} · text ${textCount}`;
   elements.sourceInfo.classList.toggle("ready", cards.length > 0);
   if (!cards.length) {
-    showEmpty("Zatím žádné kartičky", `Vlož obrázky do složky images/${subjectId}/ a spusť update_images.py, který je zapíše do images.js.`);
+    showEmpty("Zatím žádné kartičky", `Přidej obrázky do Flashcards/${subjectId}/images/ (a spusť update_images.py) nebo textové kartičky do Flashcards/${subjectId}/flashcards.json.`);
     return;
   }
   elements.emptyState.hidden = true;
@@ -220,15 +265,27 @@ function nextCard() {
 
 function renderCard() {
   const card = cards[cardIndex];
-  const display = card.displayName.replace(/[_-]+/g, " ");
+  const isText = card.type === "text";
   elements.cardNumber.textContent = fromUnknown ? "OPAKOVÁNÍ · NEVÍM" : `KARTIČKA ${cards.length - deck.length} Z ${cards.length}`;
   elements.cardNumber.classList.toggle("is-repeat", fromUnknown);
-  elements.cardTitle.textContent = display;
-  elements.cardImage.src = isRevealed ? card.full : card.blurred;
-  elements.cardImage.alt = `${display} – ${isRevealed ? "úplné znění" : "zamazaná verze"}`;
-  elements.sideBadge.textContent = isRevealed ? "ŘEŠENÍ" : "ZADÁNÍ";
-  elements.flipButtonText.textContent = isRevealed ? "Zpět na zadání" : "Otočit kartu";
-  elements.cardHelp.textContent = isRevealed ? "Umíš ji? Přetáhni kartu doprava, jinak doleva." : "Zkus si definici vybavit, potom otoč kartu.";
+  elements.cardTitle.hidden = isText;
+  elements.previewButton.hidden = isText;
+  elements.cardImageTip.hidden = isText;
+  elements.textPanel.hidden = !isText;
+  if (isText) {
+    elements.textQuestion.textContent = card.question;
+    elements.textAnswer.textContent = card.answer;
+  } else {
+    const display = card.displayName.replace(/[_-]+/g, " ");
+    elements.cardTitle.textContent = display;
+    elements.cardImage.src = isRevealed ? card.full : card.blurred;
+    elements.cardImage.alt = `${display} – ${isRevealed ? "úplné znění" : "zamazaná verze"}`;
+  }
+  elements.sideBadge.textContent = isText ? (isRevealed ? "ODPOVĚĎ" : "OTÁZKA") : (isRevealed ? "ŘEŠENÍ" : "ZADÁNÍ");
+  elements.flipButtonText.textContent = isRevealed ? (isText ? "Zpět na otázku" : "Zpět na zadání") : "Otočit kartu";
+  elements.cardHelp.textContent = isRevealed
+    ? "Umíš ji? Přetáhni kartu doprava, jinak doleva."
+    : `Zkus si ${isText ? "odpověď" : "definici"} vybavit, potom otoč kartu.`;
   elements.flashcard.classList.toggle("is-revealed", isRevealed);
   renderProgress();
 }
@@ -275,7 +332,7 @@ async function answer(known) {
   await flyOut(known ? 1 : -1);
   nextCard();
   // Na obrázek má smysl čekat jen tehdy, když je karta mezitím odlétnutá (neviditelná).
-  if (cardIndex >= 0 && !animationsOff()) await imageReady(elements.cardImage);
+  if (cardIndex >= 0 && cards[cardIndex].type === "image" && !animationsOff()) await imageReady(elements.cardImage);
   resetCardMotion();
   if (cardIndex >= 0) flyIn();
   busy = false;
@@ -413,7 +470,7 @@ function setZoom(nextZoom) {
 }
 function resetZoom() { offsetX = 0; offsetY = 0; setZoom(1); }
 function openViewer() {
-  if (cardIndex < 0 || busy) return;
+  if (cardIndex < 0 || busy || cards[cardIndex].type !== "image") return;
   priorFocus = document.activeElement;
   elements.viewerImage.src = elements.cardImage.src;
   elements.viewerImage.alt = elements.cardImage.alt;
@@ -490,7 +547,7 @@ elements.unknownButton.addEventListener("click", () => answer(false));
 elements.restartButton.addEventListener("click", () => { startSession(); flyIn(); elements.flipButton.focus(); });
 elements.previewButton.addEventListener("click", openViewer);
 window.addEventListener("hashchange", () => { const id = subjectFromHash(); if (id) selectSubject(id); });
-elements.cardImage.addEventListener("error", () => showToast("Obrázek chybí. Zkontroluj názvy souborů v images/ a images.js."));
+elements.cardImage.addEventListener("error", () => showToast(`Obrázek chybí. Zkontroluj soubory ve Flashcards/${subjectId}/images/ a spusť update_images.py.`));
 document.addEventListener("keydown", (event) => {
   if (!elements.viewer.hidden) {
     if (event.key === "Escape") { event.preventDefault(); closeViewer(); }

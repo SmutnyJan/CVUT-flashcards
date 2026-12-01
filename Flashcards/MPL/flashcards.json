@@ -1,0 +1,8 @@
+{
+  "flashcards": [
+    {
+      "question": "Ukázková otázka: jak se do tohoto souboru píšou kartičky?",
+      "answer": "Každá kartička je dvojice otázka (question) a odpověď (answer).\nTuhle ukázku nahraď vlastními kartičkami z MPL."
+    }
+  ]
+}

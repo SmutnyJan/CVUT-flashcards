@@ -1,0 +1,220 @@
+{
+  "flashcards": [
+    {
+      "question": "Jaké úrovně řešení digitální manipulace rozlišují zápisky v kapitole Řešení?",
+      "answer": "Jedinec → rodina → společnost → stát → Evropská unie."
+    },
+    {
+      "question": "Co znamená I-shaped profil znalostí?",
+      "answer": "Hluboká specializace v jednom oboru bez širšího mezioborového záběru."
+    },
+    {
+      "question": "Co znamená T-shaped profil znalostí?",
+      "answer": "Hluboká specializace v jednom oboru doplněná širším přehledem v dalších oblastech."
+    },
+    {
+      "question": "Co znamená π-shaped profil znalostí?",
+      "answer": "Dvě hluboké specializace doplněné širším přehledem v ostatních oblastech."
+    },
+    {
+      "question": "Co znamená M-shaped profil znalostí?",
+      "answer": "Více hlubokých specializací doplněných širokým mezioborovým přehledem."
+    },
+    {
+      "question": "Jaké tři schopnosti práce s informacemi zdůrazňují zápisky u jednotlivce?",
+      "answer": "Přijímat informace, filtrovat informace a kreativně vytvářet nové informace."
+    },
+    {
+      "question": "Co je kritické myšlení podle starších zápisků?",
+      "answer": "Pečlivá aplikace rozumu při posuzování, zda je tvrzení pravdivé; využívá vědomé a pomalé myšlení."
+    },
+    {
+      "question": "Co je backfire effect?",
+      "answer": "Jev, při němž může pokus vyvrátit určité přesvědčení paradoxně vést k jeho posílení, zejména pokud je úzce spojeno s identitou člověka. Nejde o univerzální reakci."
+    },
+    {
+      "question": "Co je informační obezita a jak jí podle zápisků předcházet?",
+      "answer": "Nadměrná konzumace informací. Prevencí je vědomě vybírat kvalitní zdroje a témata důležitá pro vlastní život, obor a společnost."
+    },
+    {
+      "question": "Co vyjadřuje Occamova břitva?",
+      "answer": "Pokud dvě vysvětlení stejně dobře odpovídají důkazům, preferujeme to, které vyžaduje méně předpokladů. Jednodušší vysvětlení však nemusí být automaticky pravdivé."
+    },
+    {
+      "question": "Jaké kroky zahrnuje technika ZZZ při posuzování názoru?",
+      "answer": "Zpochybnit → zvážit → vytvořit závěr."
+    },
+    {
+      "question": "Jaké čtyři položky obsahuje learning journal podle zápisků?",
+      "answer": "Obsah (co mě zaujalo) → emoce (co to ve mně vyvolalo) → otázka (co mě napadlo) → akce (co na základě toho udělám)."
+    },
+    {
+      "question": "Jaké tři podmínky podporují zapojení pomalého myšlení při diskusi?",
+      "answer": "Motivace, čas a dovednosti. Člověk musí chtít o věci přemýšlet, mít na to čas a být schopen informace zpracovat."
+    },
+    {
+      "question": "Jak se liší centrální a periferní cesta přesvědčování?",
+      "answer": "Centrální cesta je založena na soustředěném posouzení argumentů a logickém myšlení; periferní cesta využívá spíše rychlé reakce, emoce a jiné povrchové podněty."
+    },
+    {
+      "question": "Co je antitrust a jak souvisí s informačními platformami?",
+      "answer": "Ochrana hospodářské soutěže před zneužíváním monopolní moci; v kontextu platforem má omezovat koncentraci moci a podporovat konkurenci."
+    },
+    {
+      "question": "Co znamená interoperabilita sociálních sítí a kterých tří oblastí se podle zápisků týká?",
+      "answer": "Možnost spolupráce různých platforem, například vzájemného publikování obsahu (posting), posílání zpráv (messaging) a vyhledávání kontaktů (friend finding)."
+    },
+    {
+      "question": "Co označuje ACCESS Act ve starších zápiscích?",
+      "answer": "Americký legislativní návrh na podporu interoperability a přenositelnosti dat mezi online platformami. Zápisky jej uvádějí jako návrh řešení, nikoliv jako potvrzený platný zákon."
+    },
+    {
+      "question": "Jaké příklady opatření v rámci DMA uvádějí zápisky z roku 2022/2023?",
+      "answer": "Interoperabilitu komunikačních služeb, možnost odinstalovat určité předinstalované aplikace, omezení zvýhodňování vlastních služeb a přístup k analytickým datům. Jde o historický přehled ze zápisků."
+    },
+    {
+      "question": "Jaké příklady opatření v rámci DSA uvádějí zápisky z roku 2022/2023?",
+      "answer": "Řešení nelegálního obsahu a zboží, dohledatelnost prodejců, možnost odvolání proti moderaci, transparentnost doporučování, posuzování rizik a přístup výzkumníků k datům. Jde o historický přehled ze zápisků."
+    },
+    {
+      "question": "Co je Data Trust v kontextu starších zápisků?",
+      "answer": "Organizace či uspořádání spravující data, které je uvažováno jako alternativa k soustředění kontroly nad daty u komerční platformy."
+    },
+    {
+      "question": "Jaký alternativní model správy dat zvažují zápisky namísto jedné integrované platformy?",
+      "answer": "Oddělení sběru dat, jejich ukládání a jejich využití pro cílení a personalizaci mezi různé subjekty, aby nebyly všechny funkce pod kontrolou jediné firmy."
+    },
+    {
+      "question": "Proč zápisky zvažují decentralizované a distribuované sociální sítě?",
+      "answer": "Jako alternativu ke koncentraci moci u několika dominantních platforem a jako cestu k větší nezávislosti a interoperabilitě služeb."
+    },
+    {
+      "question": "Co je pay-to-skip?",
+      "answer": "Monetizační mechanismus, při němž uživatel platí za přeskočení nežádoucího prvku, například reklamy nebo čekání."
+    },
+    {
+      "question": "Kdo je whale v kontextu monetizace her?",
+      "answer": "Hráč, který ve hře utrácí mimořádně vysoké částky, například za herní výhody."
+    },
+    {
+      "question": "Co je artificial scarcity v kontextu dark patterns?",
+      "answer": "Uměle vytvořený nedostatek produktu nebo nabídky, který vyvolává tlak na rychlý nákup."
+    },
+    {
+      "question": "Co jsou accidental purchases v kontextu dark patterns?",
+      "answer": "Design rozhraní, který usnadňuje nechtěné nákupy, například příliš snadným potvrzením platby."
+    },
+    {
+      "question": "Co jsou anchoring tricks při zobrazování cen?",
+      "answer": "Ovlivňování vnímání ceny pomocí referenční hodnoty, například umístěním drahého produktu vedle levnějšího, který pak působí výhodněji."
+    },
+    {
+      "question": "Co je urgency messaging?",
+      "answer": "Vytváření pocitu naléhavosti pomocí sdělení o omezené dostupnosti či vysokém zájmu, aby uživatel jednal rychleji."
+    },
+    {
+      "question": "Co je drip pricing?",
+      "answer": "Postupné přidávání dalších poplatků během nákupního procesu k původně prezentované ceně, například při rezervaci hotelu."
+    },
+    {
+      "question": "Jak se může opt-out stát manipulativním designovým prvkem?",
+      "answer": "Uživatel musí aktivně odmítnout přednastavenou možnost, například předplatné nebo marketingový souhlas. Manipulativní může být zejména záměrně ztížené odmítnutí."
+    },
+    {
+      "question": "Co je default bias?",
+      "answer": "Tendence ponechat přednastavenou nebo výchozí možnost namísto aktivní změny."
+    },
+    {
+      "question": "Jak se v digitálním ovlivňování projevuje peer pressure?",
+      "answer": "Tlak okolí na rozhodování jednotlivce, například zobrazením informace, že jeho známí již provedli určitou akci."
+    },
+    {
+      "question": "Co je loss aversion a jak se liší od sunk cost fallacy?",
+      "answer": "Loss aversion je tendence vnímat ztrátu silněji než srovnatelný zisk. Sunk cost fallacy je setrvávání u rozhodnutí kvůli již vynaloženému času či penězům. Starší zápisky tyto pojmy směšují."
+    },
+    {
+      "question": "Co jsou misinformace a malinformace a jak se liší od dezinformace?",
+      "answer": "Misinformace je nepravdivá informace šířená bez úmyslu klamat; malinformace je zpravidla pravdivá informace použitá se záměrem uškodit, například zveřejnění soukromého údaje. Dezinformace je záměrně klamavá informace. Jde o terminologické upřesnění stručného rozlišení ze zápisků."
+    },
+    {
+      "question": "Jak se nazývá sedm fází řetězce dezinformací uvedených ve starších zápiscích?",
+      "answer": "Recon (analýza), Build (příprava), Seed (spuštění), Copy (šíření), Amplify (zesílení), Control (ovlivňování), Effect (výsledný dopad)."
+    },
+    {
+      "question": "Co je epistemická bublina (epistemic bubble)?",
+      "answer": "Informační prostředí, ve kterém chybějí relevantní odlišné perspektivy a lidé získávají převážně informace odpovídající společnému světonázoru."
+    },
+    {
+      "question": "Jaký je rozdíl mezi epistemickou bublinou a echo komorou?",
+      "answer": "V epistemické bublině chybějí odlišné perspektivy; echo komora navíc aktivně podrývá důvěru ve vnější zdroje a posiluje vnitřní přesvědčení."
+    },
+    {
+      "question": "Jakých pět filtrů obsahuje propagandistický model Hermana a Chomského podle zápisků?",
+      "answer": "1. Vlastnictví médií. 2. Reklamní obchodní model. 3. Závislost na mocenských zdrojích informací. 4. Disciplinování médií (flak). 5. Konstrukce vnějšího nepřítele."
+    },
+    {
+      "question": "Co je flak v modelu pěti filtrů médií?",
+      "answer": "Tlak a negativní reakce disciplinující média, například žaloby, stížnosti či jiné formy organizovaného nátlaku."
+    },
+    {
+      "question": "Co je productivity paradox v pojetí starších zápisků?",
+      "answer": "Zavedení nové technologie do jediné části procesu nemusí zvýšit produktivitu; bez přizpůsobení celého procesu ji může dokonce snížit."
+    },
+    {
+      "question": "Jak chápe Marshall McLuhan technologie jako rozšíření člověka?",
+      "answer": "Technologie rozšiřují lidské schopnosti a jako média nejsou neutrální; ovlivňují způsob lidského vnímání a jednání."
+    },
+    {
+      "question": "Co byly Protokoly sionských mudrců?",
+      "answer": "Antisemitský podvrh publikovaný na počátku 20. století (v zápiscích 1903), který falešně vydával smyšlený plán židovského spiknutí za skutečnost."
+    },
+    {
+      "question": "Jaké zásady práce veřejnoprávních médií vyjmenovávají starší zápisky?",
+      "answer": "Nezávislost na politických stranách, snaha o neutralitu, objektivita a více zdrojů, vyváženost a dodržování etického kodexu."
+    },
+    {
+      "question": "Co je PageRank a do jakého období jej řadí zápisky?",
+      "answer": "Algoritmus hodnocení významu webových stránek využívající strukturu odkazů mezi nimi. Zápisky jej řadí do roku 1997 před vznikem Googlu v roce 1998."
+    },
+    {
+      "question": "Jak se liší reklamní model pay-per-click a pay-per-view?",
+      "answer": "Pay-per-click (PPC) znamená platbu za kliknutí na reklamu; pay-per-view znamená v kontextu zápisků platbu za její zobrazení."
+    },
+    {
+      "question": "Jakou funkci má RSS při distribuci podcastů?",
+      "answer": "Autor publikuje RSS kanál s informacemi o epizodách a odkazy na obsah, ze kterého mohou podcastové aplikace přebírat a zpřístupňovat nové epizody posluchačům."
+    },
+    {
+      "question": "Jaké další osobnostní modely vedle OCEAN zmiňují starší zápisky?",
+      "answer": "Myers–Briggs Type Indicator (MBTI) a DISC. Jde o uvedené alternativní modely, nikoliv tvrzení o jejich rovnocenné vědecké platnosti."
+    },
+    {
+      "question": "Jaké čtyři dvojice preferencí uvádějí zápisky u MBTI?",
+      "answer": "E/I (extraverze/introverze), S/N (smyslové vnímání/intuice), T/F (myšlení/cítění), J/P (usuzování/vnímání)."
+    },
+    {
+      "question": "Kdo jsou data brokeři?",
+      "answer": "Subjekty, které shromažďují, nakupují a poskytují data o jednotlivcích jiným organizacím, například údaje ze zákaznických věrnostních programů pro profilování či marketing."
+    },
+    {
+      "question": "Jakých pět úrovní strategické komunikace uvádějí starší zápisky?",
+      "answer": "Hodnoty (za čím stojíme) → vize (kam směřujeme) → mise (co děláme a pro koho) → strategie (jak budeme postupovat) → taktika (konkrétní kroky)."
+    },
+    {
+      "question": "Jaké stupně od fyzického k virtuálnímu světu uvádějí zápisky?",
+      "answer": "Fyzický svět → Augmented Reality (AR) → Mixed Reality (MR) → Augmented Virtuality (AV) → Virtual Reality (VR). Jde o členění použité ve starších zápiscích."
+    },
+    {
+      "question": "Jakých pět fází conversion funnelu uvádějí starší zápisky?",
+      "answer": "Discovery (objevení) → Interest (zájem) → Appraisal (posouzení) → Confirmation (potvrzení) → Conversion (cílová akce, např. nákup)."
+    },
+    {
+      "question": "Jak funguje item-based doporučování v příkladu starších zápisků?",
+      "answer": "Uživatel dostává doporučení na položky podobné těm, které právě prohlíží, například další pračky nebo komedie. Zápisky ho stavějí do kontrastu s doporučováním na základě chování podobných uživatelů."
+    },
+    {
+      "question": "Co popisuje pravidlo uživatelské participace přibližně 1–9–90?",
+      "answer": "Malá část uživatelů vytváří obsah (asi 1 %), další menšina přispívá, komentuje či sdílí (asi 9–10 %) a většina obsah pouze konzumuje. Jde o orientační pravidlo, nikoliv pevný zákon."
+    }
+  ]
+}

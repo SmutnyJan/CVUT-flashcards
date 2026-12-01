@@ -1,0 +1,244 @@
+{
+  "flashcards": [
+    {
+      "question": "Kdy a kým byl vynalezen knihtisk?",
+      "answer": "Kolem roku 1450 Johannesem Gutenbergem."
+    },
+    {
+      "question": "Kdo je autorem výroku „The medium is the message“?",
+      "answer": "Marshall McLuhan."
+    },
+    {
+      "question": "Co znamená „The medium is the message“?",
+      "answer": "Samotné médium a jeho vlastnosti formují lidské chování, myšlení a společnost, nikoliv pouze přenášený obsah."
+    },
+    {
+      "question": "Co je technologický determinismus?",
+      "answer": "Teorie, podle níž technologie aktivně formují lidské chování, myšlení a společenské uspořádání."
+    },
+    {
+      "question": "Co je sociální determinismus?",
+      "answer": "Teorie, podle níž společnost, její potřeby, hodnoty a mocenské struktury určují využití a dopady technologií."
+    },
+    {
+      "question": "Jaké jsou čtyři prvky McLuhanovy tetrády mediálních efektů?",
+      "answer": "Enhances (posiluje), Obsoletes (činí zastaralým), Retrieves (obnovuje), Reverses (obrací v opak)."
+    },
+    {
+      "question": "Jaké jsou čtyři fáze Baudrillardových simulaker?",
+      "answer": "1. Věrný odraz reality. 2. Maska a deformace reality. 3. Maskování absence reality (iluze). 4. Čisté simulakrum."
+    },
+    {
+      "question": "Co je simulakrum?",
+      "answer": "Kopie bez originálu, znak bez přímého vztahu k realitě."
+    },
+    {
+      "question": "Co je hyperrealita?",
+      "answer": "Stav, kdy mediální reprezentace a simulace nahrazují skutečnou realitu."
+    },
+    {
+      "question": "Kdo napsal Manufacturing Consent?",
+      "answer": "Edward S. Herman a Noam Chomsky."
+    },
+    {
+      "question": "Jaká máme v ČR veřejnoprávní média?",
+      "answer": "Česká televize (ČT), Český rozhlas (ČRo), Česká tisková kancelář (ČTK)."
+    },
+    {
+      "question": "Jaké je základní poslání veřejnoprávních médií podle modelu BBC?",
+      "answer": "Informovat, vzdělávat a bavit."
+    },
+    {
+      "question": "Jaké americké zákonné ustanovení upravuje odpovědnost online platforem za uživatelský obsah?",
+      "answer": "Section 230 (1996)."
+    },
+    {
+      "question": "Jaké jsou čtyři hlavní oblasti digitálního ovlivňování?",
+      "answer": "Propaganda, komerce, reputace, well-being."
+    },
+    {
+      "question": "Co je cílem propagandy?",
+      "answer": "Formování veřejného mínění za účelem získání nebo udržení moci."
+    },
+    {
+      "question": "Co je cílem komerčního ovlivňování?",
+      "answer": "Generování zisku."
+    },
+    {
+      "question": "Co je cílem reputačního ovlivňování?",
+      "answer": "Posílení nebo poškození veřejného obrazu osoby, organizace či myšlenky."
+    },
+    {
+      "question": "Co je dezinformace?",
+      "answer": "Záměrně vytvořená nebo šířená klamavá informace s cílem uvést příjemce v omyl."
+    },
+    {
+      "question": "Jaké jsou tři vrcholy manipulační triády?",
+      "answer": "Mozek (hostitel), obsah (původce), prostředí."
+    },
+    {
+      "question": "Co je kognitivní zkreslení?",
+      "answer": "Systematická odchylka v myšlení, která může vést k chybnému úsudku."
+    },
+    {
+      "question": "Jaké jsou dva systémy myšlení podle Daniela Kahnemana?",
+      "answer": "Systém 1 – rychlé, intuitivní a automatické myšlení. Systém 2 – pomalé, vědomé a analytické myšlení."
+    },
+    {
+      "question": "Co je neuroplasticita?",
+      "answer": "Schopnost mozku měnit svou strukturu a funkční organizaci v reakci na zkušenosti, učení a prostředí."
+    },
+    {
+      "question": "Jaké dva druhy neuroplasticity rozlišujeme?",
+      "answer": "Strukturální a funkční."
+    },
+    {
+      "question": "Co je strukturální neuroplasticita?",
+      "answer": "Fyzická změna neuronových spojení, například vznik nových synapsí nebo posilování existujících."
+    },
+    {
+      "question": "Co je funkční neuroplasticita?",
+      "answer": "Schopnost mozku reorganizovat své funkce, například přesunout funkci poškozené oblasti do jiné oblasti."
+    },
+    {
+      "question": "Jmenuj alespoň dva neurotransmitery.",
+      "answer": "Dopamin a serotonin."
+    },
+    {
+      "question": "Jakou roli hraje dopamin?",
+      "answer": "Motivace, odměňování, učení a vznik závislostí."
+    },
+    {
+      "question": "Jaké jsou čtyři skupiny kognitivních zkreslení podle Cognitive Bias Codex?",
+      "answer": "Too Much Information, Not Enough Meaning, Need to Act Fast, What Should We Remember?"
+    },
+    {
+      "question": "Co je konfirmační zkreslení (confirmation bias)?",
+      "answer": "Tendence upřednostňovat informace potvrzující naše existující přesvědčení."
+    },
+    {
+      "question": "Co je apofenie?",
+      "answer": "Tendence hledat smysluplné vzorce a souvislosti v náhodných nebo nesouvisejících datech."
+    },
+    {
+      "question": "Co je mere-exposure effect?",
+      "answer": "Efekt pouhého vystavení – tendence hodnotit pozitivněji podněty, kterým jsme opakovaně vystaveni."
+    },
+    {
+      "question": "Kdo popsal mere-exposure effect?",
+      "answer": "Robert Zajonc."
+    },
+    {
+      "question": "Mezi čím nastává rovnováha ve stavu flow?",
+      "answer": "Mezi schopnostmi člověka a náročností výzvy."
+    },
+    {
+      "question": "Kdo je autorem konceptu flow?",
+      "answer": "Mihaly Csikszentmihalyi."
+    },
+    {
+      "question": "Co nastává, pokud je výzva příliš náročná vzhledem ke schopnostem člověka?",
+      "answer": "Úzkost."
+    },
+    {
+      "question": "Co nastává, pokud je výzva příliš snadná vzhledem ke schopnostem člověka?",
+      "answer": "Nuda."
+    },
+    {
+      "question": "Co je dark pattern?",
+      "answer": "Manipulativní designový prvek, který uživatele vede k rozhodnutí ve prospěch poskytovatele služby, často na úkor vlastních zájmů."
+    },
+    {
+      "question": "Jmenuj alespoň dva příklady dark patterns uvedené ve starší zkoušce.",
+      "answer": "Loot boxes a pay-to-win."
+    },
+    {
+      "question": "Co je mem?",
+      "answer": "Jednotka kulturní informace, která se šíří imitací (replikací)."
+    },
+    {
+      "question": "Kdo zavedl pojem mem?",
+      "answer": "Richard Dawkins v knize Sobecký gen (1976)."
+    },
+    {
+      "question": "Jaké tři evoluční principy se uplatňují v memetice?",
+      "answer": "Dědičnost, variace (mutace) a selekce."
+    },
+    {
+      "question": "Co je memplex?",
+      "answer": "Komplex vzájemně provázaných memů, narativů a symbolů tvořících ucelený systém."
+    },
+    {
+      "question": "Jak hluboká je sociální síť podle principu malého světa?",
+      "answer": "Přibližně 6 kroků (5–6 podle skript)."
+    },
+    {
+      "question": "Kolik je Dunbarovo číslo?",
+      "answer": "Přibližně 150."
+    },
+    {
+      "question": "Co vyjadřuje Dunbarovo číslo?",
+      "answer": "Odhad kognitivního limitu počtu stabilních sociálních vztahů, které člověk dokáže udržovat."
+    },
+    {
+      "question": "Co je astroturfing?",
+      "answer": "Vytváření umělého hnutí, které se tváří jako spontánní a autentický projev vůle veřejnosti."
+    },
+    {
+      "question": "Co je attention economy?",
+      "answer": "Ekonomika pozornosti – soupeření o omezenou lidskou pozornost jako vzácnou a ekonomicky hodnotnou komoditu."
+    },
+    {
+      "question": "Co znamená DSA?",
+      "answer": "Digital Services Act – akt o digitálních službách."
+    },
+    {
+      "question": "Co znamená DMA?",
+      "answer": "Digital Markets Act – akt o digitálních trzích."
+    },
+    {
+      "question": "Jakých pět dimenzí obsahuje Big Five (OCEAN)?",
+      "answer": "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism."
+    },
+    {
+      "question": "Jakých pět dimenzí obsahuje Big Five česky?",
+      "answer": "Otevřenost, svědomitost, extraverze, přívětivost, neuroticismus."
+    },
+    {
+      "question": "Co znamená Openness v modelu OCEAN?",
+      "answer": "Otevřenost vůči zkušenosti, zvídavost a kreativita."
+    },
+    {
+      "question": "Co znamená Conscientiousness v modelu OCEAN?",
+      "answer": "Svědomitost, organizovanost a disciplinovanost."
+    },
+    {
+      "question": "Co znamená Extraversion v modelu OCEAN?",
+      "answer": "Extraverze, společenskost a energie."
+    },
+    {
+      "question": "Co znamená Agreeableness v modelu OCEAN?",
+      "answer": "Přívětivost, empatie a ochota spolupracovat."
+    },
+    {
+      "question": "Co znamená Neuroticism v modelu OCEAN?",
+      "answer": "Neuroticismus, náchylnost ke stresu a negativním emocím."
+    },
+    {
+      "question": "Jakých je šest základních dimenzí identity?",
+      "answer": "Individuální × kolektivní; esencialistická × konstruktivistická; subjektivní × objektivní; stabilní × fluidní; autentická × performativní; reálná × mediovaná."
+    },
+    {
+      "question": "Co znamená performativní identita?",
+      "answer": "Identita utvářená tím, jak se chováme, vystupujeme a prezentujeme před ostatními."
+    },
+    {
+      "question": "Co znamená fluidní identita?",
+      "answer": "Identita, která se dynamicky mění v závislosti na zkušenostech, čase a kontextu."
+    },
+    {
+      "question": "Co znamená sociálně konstruovaná identita?",
+      "answer": "Identita vznikající prostřednictvím sociálních interakcí, vztahů a kulturních vlivů."
+    }
+  ]
+}

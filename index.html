@@ -49,9 +49,13 @@
             Zvětšit
           </span>
         </button>
+        <div id="textPanel" class="text-panel" hidden>
+          <p id="textQuestion" class="text-question"></p>
+          <p id="textAnswer" class="text-answer"></p>
+        </div>
         <div class="card-bottomline">
           <span id="cardHelp">Zkus si definici vybavit, potom otoč kartu.</span>
-          <span class="card-image-tip">Klepnutím zvětšíš obrázek</span>
+          <span id="cardImageTip" class="card-image-tip">Klepnutím zvětšíš obrázek</span>
         </div>
       </section>
 
@@ -59,9 +63,9 @@
         <div class="empty-illustration" aria-hidden="true">
           <svg viewBox="0 0 80 80"><rect x="12" y="16" width="56" height="48" rx="9"/><path d="M22 29h28M22 39h19M22 49h11"/><circle cx="58" cy="53" r="13"/><path d="M58 47v12M52 53h12"/></svg>
         </div>
-        <h2 id="emptyTitle">Žádné kartičky</h2>
-        <p id="emptyText">Přidej dvojice obrázků do složky předmětu v images/ a spusť update_images.py.</p>
-        <p class="empty-example"><code>definition_1.png</code> + <code>definition_1_flipped.png</code></p>
+        <h2 id="emptyTitle">Načítám kartičky…</h2>
+        <p id="emptyText"></p>
+        <p id="emptyExample" class="empty-example" hidden><code>images/definition_1.png</code> + <code>images/definition_1_flipped.png</code> nebo <code>flashcards.json</code></p>
       </section>
 
       <section id="doneState" class="empty-state done-state" aria-live="polite" hidden>

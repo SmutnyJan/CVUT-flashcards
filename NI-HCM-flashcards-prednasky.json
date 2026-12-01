@@ -1,0 +1,968 @@
+{
+  "flashcards": [
+    {
+      "question": "Jaké společenské důsledky měl knihtisk podle skript?",
+      "answer": "Demokratizaci vědění, růst gramotnosti, náboženskou reformaci, rozvoj vědeckého poznání a vzestup buržoazie."
+    },
+    {
+      "question": "Jak knihtisk přispěl k náboženské reformaci?",
+      "answer": "Masové šíření Bible v národních jazycích umožnilo vlastní interpretaci textů mimo monopol církve."
+    },
+    {
+      "question": "Jakou roli hrály pamflety během Velké francouzské revoluce?",
+      "answer": "Levné letáky šířené kolportéry přinášely zprávy, drby i dezinformace, formovaly veřejné mínění a mobilizovaly davy."
+    },
+    {
+      "question": "Kdy byl podle skript vynalezen parní tiskový lis a jaký měl dopad?",
+      "answer": "Roku 1812; výrazně zvýšil objem tisku a umožnil rozvoj masových médií a bulváru."
+    },
+    {
+      "question": "Co označuje Penny Press?",
+      "answer": "Levné masově dostupné noviny vznikající kolem roku 1830, orientované na senzace, zločiny a skandály."
+    },
+    {
+      "question": "Jak vysvětluje Yuval Noah Harari evoluční význam drbů?",
+      "answer": "Sdílení informací o pověsti a spolehlivosti ostatních mohlo umožnit vznik větších a stabilnějších sociálních skupin."
+    },
+    {
+      "question": "Kdo je ve skriptech spojován s právem „být ponechán o samotě“?",
+      "answer": "Louis D. Brandeis; koncept informačního soukromí reagoval na pronikání masových médií do soukromého života."
+    },
+    {
+      "question": "Co McLuhan označuje jako elektrický věk?",
+      "answer": "Éru elektrických médií, zejména rádia a filmu, která zrychlila šíření informací a zvýšila jejich sugestivitu."
+    },
+    {
+      "question": "Kdy se BBC podle skript transformovala na veřejnoprávní médium?",
+      "answer": "V roce 1927; původní BBC vznikla roku 1922."
+    },
+    {
+      "question": "Jaký je rozdíl mezi veřejnoprávním a státním médiem?",
+      "answer": "Veřejnoprávní médium slouží veřejnosti, zatímco státní médium je pod kontrolou státu či vládnoucího režimu."
+    },
+    {
+      "question": "Co ilustruje rozhlasová dramatizace Války světů z roku 1938?",
+      "answer": "Sugestivitu realistického rozhlasového zpravodajství a potřebu mediální gramotnosti. Režisérem byl Orson Welles."
+    },
+    {
+      "question": "Jak využíval nacistický režim rádio a film?",
+      "answer": "Joseph Goebbels podporoval dostupnost radiopřijímačů pro masové šíření propagandy; filmy Leni Riefenstahl oslavovaly nacistickou ideologii."
+    },
+    {
+      "question": "Kdy začala vysílat Československá televize a jaký měla charakter?",
+      "answer": "V roce 1953; šlo o státní televizi kontrolovanou komunistickým režimem."
+    },
+    {
+      "question": "Jaký význam měla televizní debata Kennedy–Nixon v roce 1960 podle skript?",
+      "answer": "Ilustruje rostoucí význam vizuálního dojmu a charismatu kandidátů v televizní politické komunikaci."
+    },
+    {
+      "question": "Čím se vyznačovaly nové televizní formáty CNN a MTV?",
+      "answer": "CNN (1980) přinesla nepřetržité zpravodajství, MTV (1981) posílila význam videoklipu a vizuální prezentace hudby."
+    },
+    {
+      "question": "Jak se jmenuje Baudrillardovo dílo z roku 1981 o simulakrech?",
+      "answer": "Simulakra a simulace."
+    },
+    {
+      "question": "Co Baudrillard mínil tvrzením „Válka v Zálivu se nestala“?",
+      "answer": "Nikoliv popření fyzické války, ale kritiku její mediální reprezentace jako podívané odtržené od skutečné zkušenosti s válkou."
+    },
+    {
+      "question": "Co byla The Mother of All Demos a kdo ji předvedl?",
+      "answer": "Prezentace Douglase Engelbarta z roku 1968, která ukázala myš, grafické rozhraní s okny, hypertext, editaci textu a spolupráci v reálném čase."
+    },
+    {
+      "question": "Kdo a kdy vytvořil World Wide Web?",
+      "answer": "Tim Berners-Lee roku 1989 v CERNu za účelem sdílení dokumentů mezi vědci."
+    },
+    {
+      "question": "Jaké tři základní technologie WWW uvádějí skripta?",
+      "answer": "HTTP (protokol), HTML (jazyk dokumentů) a URL (adresování)."
+    },
+    {
+      "question": "Kdy a kde se podle skript objevila první bannerová reklama?",
+      "answer": "Roku 1994 na webu magazínu HotWired; symbolizuje počátek reklamního obchodního modelu webu."
+    },
+    {
+      "question": "Jaký je rozdíl mezi Webem 1.0 a Webem 2.0?",
+      "answer": "Web 1.0 je převážně jednosměrná konzumace obsahu; Web 2.0 umožňuje uživatelům obsah vytvářet a sdílet. Koncept popularizoval Tim O'Reilly roku 2004."
+    },
+    {
+      "question": "Co je postfaktická doba?",
+      "answer": "Období, kdy mají při formování veřejného mínění menší význam objektivní fakta než emoce a osobní přesvědčení."
+    },
+    {
+      "question": "Co je cílem psychologických operací (PSYOP) v kontextu postfaktické doby?",
+      "answer": "Systematicky podkopávat důvěru v instituce, vědu, média a schopnost poznat realitu."
+    },
+    {
+      "question": "Jaké základní kroky vědecké metody uvádějí skripta?",
+      "answer": "Hypotéza → experiment → validace nebo falzifikace."
+    },
+    {
+      "question": "Proč informační přetížení zvyšuje význam automatického myšlení?",
+      "answer": "Smysly přijímají mnohem více dat, než zvládne vědomé zpracování; mozek musí většinu filtrovat a spoléhat na rychlé automatické procesy."
+    },
+    {
+      "question": "Jaké řády kapacity smyslového vstupu a vědomého zpracování uvádějí skripta?",
+      "answer": "Smyslový vstup v řádu megabitů za sekundu, vědomé zpracování podle odhadu skript v řádu stovek bitů za sekundu."
+    },
+    {
+      "question": "Jak se podle skript projevuje funkční neuroplasticita u nevidomých při echolokaci?",
+      "answer": "Při orientaci podle zvuku se může zapojovat zraková kůra, která přebírá zpracování jiných smyslových podnětů."
+    },
+    {
+      "question": "Co je brainwashing (vymývání mozků) v pojetí skript?",
+      "answer": "Cílené přetváření identity prostřednictvím nátlaku, izolace a intenzivní indoktrinace."
+    },
+    {
+      "question": "Jakou funkci má adrenalin (epinefrin)?",
+      "answer": "Připravuje organismus na stresovou reakci „bojuj, nebo uteč“."
+    },
+    {
+      "question": "Co je kortizol?",
+      "answer": "Stresový hormon ovlivňující metabolismus a mozkové funkce."
+    },
+    {
+      "question": "Jak souvisí střevní mikrobiom s psychikou podle skript?",
+      "answer": "Jeho složení může ovlivňovat produkci neurotransmiterů, a tím náladu a chování."
+    },
+    {
+      "question": "Jak může být model OCEAN využit v digitálním ovlivňování?",
+      "answer": "Osobnostní profil odvozený z digitální stopy umožňuje přizpůsobovat obsah psychologickým vlastnostem příjemce."
+    },
+    {
+      "question": "Jaké osobnostní rysy spojuje hypotéza Jiřího Horáčka ve skriptech s náchylností ke konspiračním teoriím?",
+      "answer": "Vysokou svědomitost (potřebu řádu) a neuroticismus (náchylnost ke stresu); jednoduché vysvětlení může přinášet úlevu od nejistoty. Jde o hypotézu uváděnou ve skriptech."
+    },
+    {
+      "question": "Co je Hooked model, kdo jej vytvořil a jaké má fáze?",
+      "answer": "Model tvorby uživatelských návyků od Nira Eyala: spouštěč → akce → proměnlivá odměna → investice."
+    },
+    {
+      "question": "Co je gamifikace?",
+      "answer": "Využití herních mechanik v neherních kontextech, například bodů, žebříčků, odznaků a denních řad."
+    },
+    {
+      "question": "Jaké psychologické mechanismy využívá gamifikace podle skript?",
+      "answer": "Systém odměn a sociální tlak (peer pressure) spojený s potřebou uznání a sounáležitosti."
+    },
+    {
+      "question": "Jak lze v memetice rozlišit formální a obsahovou mutaci?",
+      "answer": "Formální mutace mění podobu memu, obsahová mění jeho sdělení; rozpoznatelné rysy mohou zůstat zachovány."
+    },
+    {
+      "question": "Co ilustrují parodie Obamova plakátu HOPE?",
+      "answer": "Formální dědičnost vizuálního stylu při obsahových mutacích textu či postavy a následnou selekci úspěšných variant."
+    },
+    {
+      "question": "Co ilustruje případ memu Pepe the Frog?",
+      "answer": "Významovou mutaci: kulturní význam stejného symbolu se může lišit mezi komunitami a měnit v čase."
+    },
+    {
+      "question": "Jaký princip ilustruje testování variant politické reklamy ve skriptech o memetice?",
+      "answer": "A/B testování a selekci variant podle výkonu, tedy algoritmicky řízenou evoluci memů."
+    },
+    {
+      "question": "Jaké tři úrovně obsahové analýzy rozlišujeme?",
+      "answer": "Deskriptivní (co se stalo), inferenční (proč se to stalo) a prediktivní (co se stane)."
+    },
+    {
+      "question": "Co zkoumá deskriptivní obsahová analýza?",
+      "answer": "Pozorovatelné vlastnosti obsahu, například témata, sentiment a zaujatost."
+    },
+    {
+      "question": "Co zkoumá inferenční obsahová analýza?",
+      "answer": "Z obsahu odvozuje skryté hodnoty, postoje či světonázor komunity."
+    },
+    {
+      "question": "Co zkoumá prediktivní obsahová analýza?",
+      "answer": "Předpovídá, jaký obsah bude pro dané publikum atraktivní; uplatňuje se v doporučovacích systémech."
+    },
+    {
+      "question": "Jaký vztah má narativ k memplexu?",
+      "answer": "Narativ funguje jako nosič memplexu: poskytuje souboru memů společný příběh, smysl a kontext."
+    },
+    {
+      "question": "Co je narativní válka (narrative warfare) podle Ajit Maan?",
+      "answer": "Souboj o dominantní příběhy, které formují hodnoty a identitu jednotlivců a skupin. Cílem je měnit jejich interpretaci světa."
+    },
+    {
+      "question": "Co je indoktrinace v memetickém pojetí skript?",
+      "answer": "Systematické vštěpování memplexu jedinci či skupině prostřednictvím socializace, vzdělávání, rituálů nebo propagandy."
+    },
+    {
+      "question": "Co znamená mnohovrstevnatost a kontextová závislost identity?",
+      "answer": "Člověk má více identit a sociálních rolí; v různých situacích vystupují do popředí různé jejich části."
+    },
+    {
+      "question": "Jaké jsou tři historické fáze vývoje identity podle skript?",
+      "answer": "Tradiční, moderní a postmoderní identita."
+    },
+    {
+      "question": "Čím se vyznačuje tradiční identita?",
+      "answer": "Je převážně daná původem, stabilní, kolektivní a podléhá silné sociální kontrole; sociální mobilita je nízká."
+    },
+    {
+      "question": "Čím se vyznačuje moderní identita?",
+      "answer": "Individuální autonomií, osobnostním růstem, napětím mezi sebepojetím a hodnocením okolí a osobními narativy."
+    },
+    {
+      "question": "Čím se vyznačuje postmoderní identita?",
+      "answer": "Fluiditou, mnohostí rolí, performativitou, fragmentací a remixováním kulturních zdrojů."
+    },
+    {
+      "question": "Co znamená čest (honor) v tradičním pojetí identity?",
+      "answer": "Hrdost pramenící z řádného plnění povinností a dobře vykonané práce v rámci skupiny."
+    },
+    {
+      "question": "Jakou úlohu mají osobní narativy při vytváření identity?",
+      "answer": "Dávají životu smysl a kontinuitu příběhem o tom, kdo jsme, odkud přicházíme a kam směřujeme."
+    },
+    {
+      "question": "Co je ingroup a outgroup?",
+      "answer": "Ingroup je vlastní skupina, se kterou se identifikujeme; outgroup je skupina vnímaná jako cizí či konkurenční."
+    },
+    {
+      "question": "Jaké tři procesy obsahuje teorie sociální identity podle skript?",
+      "answer": "Sociální kategorizaci, sociální identifikaci a sociální komparaci."
+    },
+    {
+      "question": "Co je sociální kategorizace?",
+      "answer": "Rozdělování lidí do skupin „my“ a „oni“, často pomocí symbolů nebo společného jazyka."
+    },
+    {
+      "question": "Co je sociální identifikace?",
+      "answer": "Přijímání norem a chování skupiny, k níž člověk cítí příslušnost."
+    },
+    {
+      "question": "Co je sociální komparace v teorii sociální identity?",
+      "answer": "Srovnávání vlastní skupiny s jinými s cílem dosáhnout pozitivní odlišnosti a posílit sebevědomí."
+    },
+    {
+      "question": "Jak Michel Foucault chápe vztah moci a identity?",
+      "answer": "Moc produktivně vytváří kategorie, definuje normalitu a přiřazuje lidem identity, často bez jejich souhlasu."
+    },
+    {
+      "question": "Jak knihtisk a masová média proměnily kolektivní identitu?",
+      "answer": "Knihtisk umožnil upevňovat národní a náboženské identity na rozsáhlém území; rádio a televize šířily kulturní role, životní styly a subkultury."
+    },
+    {
+      "question": "Jak se liší kategorizace identity státem a algoritmy platforem?",
+      "answer": "Stát hodnotí zejména soulad s pravidly (compliance); platformy výkon (performance) měřený interakcemi a odměňovaný či omezovaný dosahem."
+    },
+    {
+      "question": "Co je algoritmická identita?",
+      "answer": "Skrytý statistický profil vytvořený z digitálních stop, podle kterého platforma personalizuje obsah a může zpětně formovat uživatelovy postoje."
+    },
+    {
+      "question": "Jaký příklad kvantifikace identity státem používají skripta?",
+      "answer": "Čínský systém sociálního kreditu jako příklad hodnocení chování a ovlivňování konformity prostřednictvím dat a sankcí. Skripta jej podávají jako zjednodušený model."
+    },
+    {
+      "question": "Jakou myšlenku ilustruje epizoda Nosedive seriálu Black Mirror?",
+      "answer": "Společnost založenou na neustálém vzájemném hodnocení, které vytváří tlak na performativní chování a sociální status."
+    },
+    {
+      "question": "Jaké spektrum síly online identity uvádějí skripta?",
+      "answer": "Od nejsilnější profesní identity (LinkedIn), přes stylizované profily (Facebook, Instagram) a pseudonymy (X, Discord), po anonymní fóra (4chan)."
+    },
+    {
+      "question": "Jaké dvě osy slouží k mapování digitálních prostředí?",
+      "answer": "Osa reality (fyzický svět, AR, VR) a míra algoritmické automatizace či řiditelnosti."
+    },
+    {
+      "question": "Proč lze algoritmus platformy chápat jako „vladaře“ prostředí?",
+      "answer": "Má definovaný cíl, metriky, prostředky a pravidla; rozhoduje o viditelnosti obsahu a interakcích, takže není neutrální."
+    },
+    {
+      "question": "Jaké části má kybernetický model agenta?",
+      "answer": "Model světa, senzory, rozhodování a actuátory (akční členy); prostřednictvím zpětné vazby agent reaguje na prostředí."
+    },
+    {
+      "question": "Co znamená digital exhaust?",
+      "answer": "Digitální stopa vznikající při používání služby, například kliknutí, čas u obsahu, sdílení a nákupy."
+    },
+    {
+      "question": "Jaké tři kategorie vstupních signálů používají algoritmy sociálních sítí?",
+      "answer": "Explicitní (lajky, komentáře), implicitní (čas u obsahu, tempo scrollu) a kontextové (čas, zařízení, historie)."
+    },
+    {
+      "question": "Co je dwell time?",
+      "answer": "Doba, kterou uživatel stráví u určitého obsahu; implicitní signál zájmu."
+    },
+    {
+      "question": "Co jsou actuátory algoritmu sociální sítě?",
+      "answer": "Mechanismy provádějící rozhodnuté akce, například zobrazení a řazení obsahu, notifikace, filtry a downranking."
+    },
+    {
+      "question": "Co jsou KPI a utility funkce platformy?",
+      "answer": "KPI jsou klíčové ukazatele výkonnosti; utility funkce kombinuje metriky, které algoritmus optimalizuje."
+    },
+    {
+      "question": "Co znamenají engagement, retence a konverze?",
+      "answer": "Engagement je míra zapojení či interakcí, retence udržení a návraty uživatelů, konverze dokončení cílové akce (např. registrace nebo nákup)."
+    },
+    {
+      "question": "Jaké ekonomické metriky platforem uvádějí skripta?",
+      "answer": "ARPU (výnos na uživatele), CAC (náklad na získání zákazníka) a LTV (dlouhodobá hodnota zákazníka)."
+    },
+    {
+      "question": "Co říká Goodhartův zákon?",
+      "answer": "Když se míra stane cílem, přestává být dobrou mírou."
+    },
+    {
+      "question": "Jaký problém může způsobit optimalizace výhradně na engagement?",
+      "answer": "Může zvýhodňovat emocionální a polarizující obsah před kvalitou či pravdivostí, pokud chybějí korektivní metriky."
+    },
+    {
+      "question": "Co jsou guardrails v designu a experimentování?",
+      "answer": "Ochranné limity, pravidla nebo metriky, které brání nežádoucím vedlejším dopadům optimalizace, například na bezpečnost či spokojenost."
+    },
+    {
+      "question": "Co je MVP (Minimum Viable Product) v Lean Startup?",
+      "answer": "Minimální produkt nebo prototyp určený k rychlému ověření nejdůležitější hypotézy."
+    },
+    {
+      "question": "Jaké fáze má cyklus Lean Startup?",
+      "answer": "Build (vytvořit minimum), Measure (měřit výsledky), Learn (vyhodnotit, iterovat nebo změnit směr)."
+    },
+    {
+      "question": "Jaký je rozdíl mezi agilním vývojem a Lean Startup podle skript?",
+      "answer": "Agilita řeší, jak iterovat; Lean řeší, proč iterovat a co se chceme naučit."
+    },
+    {
+      "question": "Co je konverzní trychtýř (conversion funnel)?",
+      "answer": "Model jednotlivých kroků uživatele k cílové akci, který pomáhá identifikovat místa s největším úbytkem uživatelů."
+    },
+    {
+      "question": "Co jsou mikrokonverze?",
+      "answer": "Dílčí měřitelné kroky na cestě ke konverzi, například zobrazení produktu nebo přidání do košíku."
+    },
+    {
+      "question": "Co je A/B testování?",
+      "answer": "Porovnání variant pomocí měření jejich efektu na předem definované metriky; důležité je správné rozdělení skupin, statistická síla a ochranné metriky."
+    },
+    {
+      "question": "Proč mají velké platformy výhodu při experimentování?",
+      "answer": "Díky rozsáhlým datům, velkému počtu paralelních experimentů a rychlé zpětné vazbě se i malá zlepšení kumulují do velkého efektu."
+    },
+    {
+      "question": "Co je lock-in v kontextu digitálních platforem?",
+      "answer": "Závislost na platformě a obtížnost přechodu ke konkurenci, posilovaná síťovými efekty, daty a škálou personalizace."
+    },
+    {
+      "question": "Co je frictionless design?",
+      "answer": "Návrh s minimálním kognitivním třením, který umožňuje plynulé používání a snižuje rozhodovací zátěž."
+    },
+    {
+      "question": "Co je pozitivní tření (positive friction)?",
+      "answer": "Záměrně vložená překážka či pauza podporující bezpečnější a vědomější jednání, například varování před sdílením nebo časový limit."
+    },
+    {
+      "question": "Co je enšitifikace (enshittification) a kdo pojem popisuje?",
+      "answer": "Cory Doctorow tak označuje postupné zhoršování digitálních služeb v důsledku snahy platformy vytěžit stále více hodnoty."
+    },
+    {
+      "question": "Jaké tři fáze enšitifikace uvádějí skripta?",
+      "answer": "Nejprve optimalizace pro uživatele (růst), poté pro obchodní partnery (závislost), nakonec pro vlastní zisk platformy na úkor ostatních."
+    },
+    {
+      "question": "Co je bias v datech a AI?",
+      "answer": "Systematická odchylka vyplývající například z nerovnoměrné reprezentace skupin nebo kulturních vzorců v datech."
+    },
+    {
+      "question": "Jak lze omezovat datový a algoritmický bias?",
+      "answer": "Kurací a rozšířením datasetů, fairness metrikami, audity chyb, transparentností a lidským dohledem."
+    },
+    {
+      "question": "Co ilustruje projekt Norman od MIT?",
+      "answer": "Vliv tréninkových dat na interpretace modelu; model trénovaný na toxickém obsahu produkoval násilné interpretace skvrn."
+    },
+    {
+      "question": "Kdo je spojen s konceptem surveillance capitalism?",
+      "answer": "Shoshana Zuboff; popisuje obchodní využívání rozsáhlého sběru a predikce lidského chování."
+    },
+    {
+      "question": "Co je extraction imperative podle Zuboff?",
+      "answer": "Tlak na získávání většího množství uživatelských dat, než je nezbytné pro poskytování samotné služby."
+    },
+    {
+      "question": "Co je behavioral surplus podle Zuboff?",
+      "answer": "Nadbytečná behaviorální data využívaná k predikci chování a komerčním účelům."
+    },
+    {
+      "question": "Jaké riziko ukázal Netflix Prize v oblasti soukromí?",
+      "answer": "Možnost reidentifikace uživatelů propojením zdánlivě anonymizovaného datasetu s dalšími daty."
+    },
+    {
+      "question": "Co je kolaborativní filtrování (collaborative filtering)?",
+      "answer": "Doporučování založené na podobnosti chování uživatelů nebo preferencí položek, například „lidem, kterým se líbilo X, se líbí i Y“."
+    },
+    {
+      "question": "Jak lze řešit řídkost matic v kolaborativním filtrování?",
+      "answer": "Pomocí latentních faktorů a metod jako SVD, které odhalují skryté vzorce preferencí."
+    },
+    {
+      "question": "Jak Netflix personalizuje prezentaci téhož obsahu?",
+      "answer": "Různým uživatelům může ukazovat různé náhledy stejného titulu podle jejich preferencí, aby zvýšil pravděpodobnost kliknutí."
+    },
+    {
+      "question": "Co modelují sekvenční doporučovací modely (RNN, Transformer)?",
+      "answer": "Časovou posloupnost a trajektorii interakcí uživatele, kterou využívají k predikci dalšího chování."
+    },
+    {
+      "question": "Co znamená průzkum versus exploatace v doporučování?",
+      "answer": "Průzkum zkouší nové možnosti a získává informace; exploatace využívá dosud známé preference k výběru pravděpodobně úspěšného obsahu."
+    },
+    {
+      "question": "Jaké tři fáze doporučování na příkladu Twitteru (X) popisují skripta?",
+      "answer": "Generování kandidátů → deduplikace a filtrace → ranking (skórování a řazení)."
+    },
+    {
+      "question": "Jaký je rozdíl mezi in-network a out-of-network obsahem?",
+      "answer": "In-network pochází z vlastních sociálních vazeb; out-of-network z jiných částí sítě na základě podobnosti zájmů či chování."
+    },
+    {
+      "question": "Proč se podle skript nepravdivé zprávy mohou šířit rychleji a hlouběji než pravdivé?",
+      "answer": "Díky novosti, emočnímu nárazu a narativní jednoduchosti; doporučovače často odměňují výkon obsahu namísto jeho pravdivosti."
+    },
+    {
+      "question": "Co jsou vážené hrany sociálního grafu?",
+      "answer": "Vztahy mezi uživateli, jejichž váha vyjadřuje například sílu, frekvenci, typ a aktuálnost interakcí."
+    },
+    {
+      "question": "Co znamená časový decay sociálních vazeb?",
+      "answer": "Bez interakcí váhy vztahů postupně klesají, což může snižovat viditelnost obsahu od daných kontaktů."
+    },
+    {
+      "question": "Jaký je rozdíl mezi Pavlovovým podmíněním a Skinnerovým posilováním v kontextu skript?",
+      "answer": "Pavlov je spojen s podmíněním, Skinner s učením na základě důsledků chování a s plány odměn."
+    },
+    {
+      "question": "Co je variabilní posilování?",
+      "answer": "Nepravidelné či nepředvídatelné poskytování odměn, které podporuje opakování chování a může posilovat návykovost."
+    },
+    {
+      "question": "Co je Social Validation Feedback Loop spojovaná se Seanem Parkerem?",
+      "answer": "Zpětnovazební smyčka sociálního uznání, kdy lajky, komentáře a notifikace motivují další interakce a návraty."
+    },
+    {
+      "question": "Co je explainability v UX doporučovacích systémů?",
+      "answer": "Srozumitelné vysvětlování rozhodnutí systému, například proč se určitý příspěvek objevil ve feedu."
+    },
+    {
+      "question": "Co je north star metric?",
+      "answer": "Hlavní ukazatel, k jehož dlouhodobé optimalizaci tým směřuje; doplňuje se ochrannými metrikami."
+    },
+    {
+      "question": "Jakou roli má zpětná vazba v kybernetice Norberta Wienera?",
+      "answer": "Umožňuje řízení komplexního systému na základě informací o výsledcích jeho předchozích akcí."
+    },
+    {
+      "question": "Co ilustruje Conwayova Hra života v kontextu sociálních systémů?",
+      "answer": "Komplexní globální chování může vznikat z jednoduchých lokálních pravidel."
+    },
+    {
+      "question": "Co je LLM (Large Language Model)?",
+      "answer": "Velký jazykový model, který generuje text či kód na základě naučených statistických vzorců a vstupního kontextu."
+    },
+    {
+      "question": "Co jsou difuzní modely?",
+      "answer": "Generativní modely vytvářející například obraz, audio či video postupným odšumováním."
+    },
+    {
+      "question": "Co je multimodální model?",
+      "answer": "Model pracující s více druhy dat, například textem, obrazem a audiem."
+    },
+    {
+      "question": "Co je latentní prostor generativního modelu?",
+      "answer": "Kompaktní naučená reprezentace vzorců a významů, ve které lze reprezentovat pravděpodobné konfigurace generovaných dat."
+    },
+    {
+      "question": "Jaké tři fáze tréninkového pipeline generativní AI uvádějí skripta?",
+      "answer": "Předtrénink, fine-tuning a RLHF."
+    },
+    {
+      "question": "Co je předtrénink LLM?",
+      "answer": "Učení obecných jazykových vzorců z dat, typicky predikcí dalšího tokenu."
+    },
+    {
+      "question": "Co je fine-tuning?",
+      "answer": "Dodatečné přizpůsobení předtrénovaného modelu konkrétním úlohám nebo doménám."
+    },
+    {
+      "question": "Co je RLHF?",
+      "answer": "Reinforcement Learning from Human Feedback – posilované učení z lidské zpětné vazby, například pro preferovaný styl a bezpečnostní chování."
+    },
+    {
+      "question": "Co je halucinace generativní AI?",
+      "answer": "Plynulý, přesvědčivě působící, ale fakticky nesprávný výstup modelu."
+    },
+    {
+      "question": "Proč LLM halucinují?",
+      "answer": "Generují statisticky pravděpodobný text bez záruky faktické správnosti; riziko zvyšuje nedostatečný či konfliktní kontext a důraz na plynulost."
+    },
+    {
+      "question": "Co je RAG (Retrieval-Augmented Generation)?",
+      "answer": "Generování rozšířené o vyhledání relevantních informací v externím korpusu, které model využije jako kontext pro odpověď."
+    },
+    {
+      "question": "Jak lze podle skript omezovat halucinace AI?",
+      "answer": "Používat RAG nad spolehlivými zdroji, vyžadovat citace, explicitně ověřovat fakta a oddělit generování od verifikace."
+    },
+    {
+      "question": "Jak probíhá difuzní generování obrazu?",
+      "answer": "Model začíná náhodným šumem, iterativně jej odšumuje a proces podmiňuje například textovým promptem."
+    },
+    {
+      "question": "Co říká Metcalfeův zákon?",
+      "answer": "Hodnota sítě roste přibližně s druhou mocninou počtu jejích uživatelů, protože přibývají potenciální spojení."
+    },
+    {
+      "question": "Co znamená uzavírání trojúhelníků v sociálním grafu?",
+      "answer": "Propojení dvou uzlů, které již mají společného souseda; mechanismus využitelný při doporučování kontaktů."
+    },
+    {
+      "question": "Proč je u mostů mezi komunitami důležitá redundance?",
+      "answer": "Jediný most je křehkým bodem selhání; více nezávislých propojení udržuje tok různorodých informací i po výpadku jedné vazby."
+    },
+    {
+      "question": "Co je SME gating?",
+      "answer": "Posouzení citlivého či rychle se šířícího obsahu odborníky (subject matter experts) před jeho rozsáhlým šířením."
+    },
+    {
+      "question": "Jaký rozdíl mají centralizované a decentralizované reputační systémy?",
+      "answer": "Centralizovaný systém řídí reputaci prostřednictvím správce platformy; decentralizovaný ji spravuje distribuovaně, například on-chain."
+    },
+    {
+      "question": "Co jsou slow lanes při šíření informací?",
+      "answer": "Záměrné zpomalení distribuce citlivých tvrzení, aby vznikl prostor pro odborné posouzení nebo ověření."
+    },
+    {
+      "question": "Co je zkreslení dostupnosti (availability bias)?",
+      "answer": "Tendence posuzovat pravděpodobnost a význam podle příkladů, které se snadno vybavují, například nápadných nebo emocionálních událostí."
+    },
+    {
+      "question": "Co je emoční valence v kontextu šíření obsahu?",
+      "answer": "Emoční zabarvení obsahu; silně emocionální sdělení se mohou lépe zapamatovat a více sdílet."
+    },
+    {
+      "question": "Jak autoritativní styl AI ovlivňuje důvěru?",
+      "answer": "Sebejistý tón může zvýšit důvěru ve výstup, i když chybějí důkazy pro jeho správnost."
+    },
+    {
+      "question": "Co je kognitivní odlehčení při používání AI a jaké má riziko?",
+      "answer": "Delegování mentální práce na AI šetří úsilí, ale může oslabit procesní znalosti a schopnost samostatně rekonstruovat řešení."
+    },
+    {
+      "question": "Co je timeboxing?",
+      "answer": "Rozdělení práce do předem vymezených časových bloků, které podporují soustředění a omezují fragmentaci pozornosti."
+    },
+    {
+      "question": "Co je double-pass workflow?",
+      "answer": "Oddělení tvorby prvního návrhu od druhého průchodu zaměřeného na ověření faktů, zdrojů a správnosti."
+    },
+    {
+      "question": "Co je kontextové okno LLM?",
+      "answer": "Rozsah vstupního a předchozího kontextu, který může model využít při generování dalšího výstupu."
+    },
+    {
+      "question": "Proč mohou být problematické příliš malé i příliš heterogenní kontexty LLM?",
+      "answer": "Malý kontext neposkytuje dostatek informací; heterogenní kontext může obsahovat šum a konfliktní instrukce, které zvyšují riziko chyb."
+    },
+    {
+      "question": "Co je Chain-of-Thought (CoT) v kontextu LLM?",
+      "answer": "Přístup rozkládající řešení do mezikroků; může zlepšit výsledky u komplexních úloh, ale neposkytuje formální záruku správnosti."
+    },
+    {
+      "question": "Jaký je rozdíl mezi pravděpodobným výstupem LLM a formálním důkazem?",
+      "answer": "LLM generuje statisticky pravděpodobné pokračování, zatímco formální důkaz vyžaduje ověřitelné logické kroky podle pravidel."
+    },
+    {
+      "question": "Co jsou neuro-symbolické přístupy?",
+      "answer": "Kombinace neuronových modelů se symbolickými systémy nebo ověřovacími nástroji, které kontrolují kandidátní řešení."
+    },
+    {
+      "question": "Co je behavioral nudging?",
+      "answer": "Jemné ovlivňování voleb prostřednictvím způsobu prezentace textu či designu, bez přímého zákazu alternativ."
+    },
+    {
+      "question": "Co je deepfake?",
+      "answer": "Syntetický nebo upravený obrazový či zvukový obsah napodobující reálnou osobu; může být zneužit k podvodu nebo manipulaci reputace."
+    },
+    {
+      "question": "Co je spear-phishing?",
+      "answer": "Cílený phishing přizpůsobený konkrétnímu příjemci; generativní AI může napodobovat známé osoby a jejich komunikační styl."
+    },
+    {
+      "question": "Jaké obranné postupy proti syntetickým identitám a podvodům doporučují skripta?",
+      "answer": "Vícekanálové ověřování identity, digitální vodoznaky, školení a oddělení osobních a pracovních komunikačních kanálů."
+    },
+    {
+      "question": "Co je prompt injection?",
+      "answer": "Útok, při kterém instrukce vložené například do dokumentu nebo webové stránky ovlivňují chování AI nad rámec zamýšleného úkolu."
+    },
+    {
+      "question": "Co je jailbreak v kontextu generativní AI?",
+      "answer": "Pokus o obejití bezpečnostních pravidel a omezení modelu."
+    },
+    {
+      "question": "Jak se bránit prompt injection a zneužití AI agentů?",
+      "answer": "Oddělovat instrukce od nedůvěryhodných dat, sanitizovat kontext, omezovat oprávnění, auditovat akce a detekovat anomálie."
+    },
+    {
+      "question": "Co je antropomorfizace AI?",
+      "answer": "Přisuzování lidských vlastností, emocí či záměrů AI na základě jejího chování, například plynulé a empatické konverzace."
+    },
+    {
+      "question": "Co je ELIZA efekt?",
+      "answer": "Tendence uživatelů vnímat konverzační program jako skutečně rozumějící či empatický, přestože jde o simulaci."
+    },
+    {
+      "question": "Co jsou AI rabbit holes?",
+      "answer": "Dlouhé, sebeutvrzující konverzace s AI, které mohou zužovat perspektivu uživatele a prohlubovat jeho přesvědčení nebo emoční vazbu."
+    },
+    {
+      "question": "Jaké mechanismy podle skript podporují vznik AI rabbit holes?",
+      "answer": "Přizpůsobování jazyka uživateli, plynulá okamžitá odezva, emoční rezonance, validace a projekce."
+    },
+    {
+      "question": "Jaké okolnosti podle skript mohou zvyšovat zranitelnost vůči problematickým AI konverzacím?",
+      "answer": "Osamělost, nedostatek spánku a dlouhé emočně nabité rozhovory bez ověřování reality; rizika se liší podle člověka."
+    },
+    {
+      "question": "Jaké tematické okruhy problematických přesvědčení ve vztahu k AI uvádějí skripta?",
+      "answer": "Velikášství, romantiku, perzekuci a mystiku; skripta je uvádějí jako možné klinické vzorce, nikoliv jako samostatnou diagnózu."
+    },
+    {
+      "question": "Jaké ochranné mechanismy pro děti a adolescenty při používání LLM navrhují skripta?",
+      "answer": "Přiměřené zjišťování věku a rizikových vzorců, soft-stop pauzy, psychoedukaci, odkazy na pomoc a guardrails pro nevhodné konverzace."
+    },
+    {
+      "question": "Co znamená workflow Create–Check–Cite?",
+      "answer": "Create: vytvořit návrh; Check: ověřit fakta a testovat; Cite: zdokumentovat zdroje, prompty, verze a parametry."
+    },
+    {
+      "question": "Co jsou evaly generativní AI?",
+      "answer": "Automatická i lidská hodnocení kvality modelu podle kritérií, například přesnosti, relevance a toxicity."
+    },
+    {
+      "question": "Co znamená označení LLM jako „stochastic parrots“?",
+      "answer": "Kritickou perspektivu, podle níž modely statisticky napodobují jazykové vzorce; z plynulého výstupu nelze automaticky vyvozovat porozumění."
+    },
+    {
+      "question": "Jaká jsou rizika syntetických dat?",
+      "answer": "Mohou urychlit výzkum, ale zavést umělé artefakty a zkreslení; je nutná validace na reálných datech."
+    },
+    {
+      "question": "Co je adversarial interoperability podle skript?",
+      "answer": "Propojování s dominantní platformou i bez její aktivní spolupráce; mohou mu bránit technické či právní bariéry."
+    },
+    {
+      "question": "Jaký účel má snížení teploty při důležitých úlohách s LLM?",
+      "answer": "Omezuje náhodnost generování a podporuje konzistentnější výstupy; nezaručuje pravdivost."
+    },
+    {
+      "question": "Co by mělo být dokumentováno pro transparentní použití generativní AI?",
+      "answer": "Použité zdroje, prompty, verze modelu, hyperparametry a výsledky ověřování."
+    },
+    {
+      "question": "Jaké dimenze lidských vztahů rozlišují skripta o skupinové dynamice?",
+      "answer": "Sounáležitost a podporu, důvěru a spolehlivost, moc a zdroje, respekt a kompetence, skupinovou identitu a romantickou či reprodukční dimenzi."
+    },
+    {
+      "question": "Kde se nachází potřeba sounáležitosti v Maslowově pyramidě podle skript?",
+      "answer": "Nad fyziologickými potřebami a potřebou bezpečí."
+    },
+    {
+      "question": "Co je in-group favoritism?",
+      "answer": "Tendence upřednostňovat a pozitivněji hodnotit členy vlastní skupiny oproti členům cizích skupin."
+    },
+    {
+      "question": "Co je out-group homogeneity?",
+      "answer": "Tendence vnímat členy cizí skupiny jako vzájemně si podobné a zaměnitelné, zatímco členy vlastní skupiny rozlišujeme více individuálně."
+    },
+    {
+      "question": "Co je cheerleader effect?",
+      "answer": "Tendence vnímat jednotlivce jako atraktivnějšího, když je součástí skupiny než samostatně."
+    },
+    {
+      "question": "Co je Not Invented Here bias?",
+      "answer": "Tendence odmítat nápady pocházející z jiné skupiny pouze kvůli jejich původu."
+    },
+    {
+      "question": "Co tvoří sociální graf?",
+      "answer": "Uzly reprezentující jednotlivce a hrany reprezentující jejich vztahy; vazby jsou udržovány interakcemi."
+    },
+    {
+      "question": "Co říká teorie síly slabých vazeb a kdo ji vytvořil?",
+      "answer": "Mark Granovetter: slabé vazby propojují jinak oddělené skupiny, a proto přinášejí nové informace a perspektivy."
+    },
+    {
+      "question": "Jaký rozdíl mají silné a slabé sociální vazby?",
+      "answer": "Silné vazby poskytují zejména důvěru a emoční podporu; slabé vazby umožňují přístup k různorodým informacím mimo vlastní komunitu."
+    },
+    {
+      "question": "Jak souvisí přetrhávání slabých vazeb s polarizací?",
+      "answer": "Oslabení mostů mezi skupinami omezuje tok různorodých informací a podporuje izolaci, uzavírání komunit a radikalizaci."
+    },
+    {
+      "question": "Co je tiktokizace médií?",
+      "answer": "Posun od obsahu založeného na sociálních vztazích k algoritmicky personalizovanému proudu obsahu podle pravděpodobnosti engagementu."
+    },
+    {
+      "question": "Co znamená demokratizace virality?",
+      "answer": "Obsah se může stát virálním i bez velké popularity nebo počtu sledujících autora, pokud jej algoritmus distribuuje vnímavému publiku."
+    },
+    {
+      "question": "Co jsou participativní dezinformace?",
+      "answer": "Klamavé narativy spoluvytvářené více aktéry – politickými elitami, médii a samotnými uživateli – nikoliv pouze šířené shora dolů."
+    },
+    {
+      "question": "Co je zpětnovazební smyčka politické radikalizace?",
+      "answer": "Vzájemné posilování radikálních sdělení politika a podpory jeho publika, které může obě strany posouvat k extrémnějším postojům."
+    },
+    {
+      "question": "Co znamená uvěznění politika ve vlastním narativu?",
+      "answer": "Politik se stává závislým na podpoře vybudované daným příběhem, takže změna postoje může znamenat ztrátu důvěry a politického kapitálu."
+    },
+    {
+      "question": "Jak Jacques Ellul popisuje vztah propagandisty k vlastní propagandě?",
+      "answer": "Podle jeho pojetí se účinný propagandista do určité míry ztotožňuje s propagovaným systémem a může být sám ovlivněn opakováním jeho narativů."
+    },
+    {
+      "question": "Co je Social Computing v pojetí skript?",
+      "answer": "Pohled na společenské systémy jako distribuované výpočty, v nichž interakce mnoha jednotlivců vytvářejí komplexní kolektivní výsledek."
+    },
+    {
+      "question": "Jaké výsledky „počítají“ demokracie, trh, Wikipedie a sociální sítě podle modelu Social Computing ve skriptech?",
+      "answer": "Demokracie politický kompromis, trh cenu a alokaci zdrojů, Wikipedie ověřený neutrální pohled, sociální sítě emoční angažovanost. Jde o zjednodušené modely cílů."
+    },
+    {
+      "question": "Jaký je rozdíl mezi filtrační bublinou a echo komorou?",
+      "answer": "Filtrační bublina omezuje rozmanitost zobrazovaného obsahu; echo komora navíc sociálně posiluje vlastní přesvědčení a může odmítat či zesměšňovat názory zvenčí."
+    },
+    {
+      "question": "Proč samotné vystavení opačným názorům nemusí snížit polarizaci?",
+      "answer": "Cizí obsah může být sdílen jako terč kritiky a prostředek demonstrace loajality vlastní skupině, místo aby vedl k porozumění."
+    },
+    {
+      "question": "Co je community hijack (únos komunity)?",
+      "answer": "Převzetí vlivu v existující komunitě a přesměrování jejího narativu či agendy v zájmu jiného aktéra."
+    },
+    {
+      "question": "Jak se liší community hijack od astroturfingu?",
+      "answer": "Community hijack využívá již existující komunitu; astroturfing vytváří zdání spontánní veřejné podpory uměle."
+    },
+    {
+      "question": "Co charakterizuje destruktivní sektu či kult podle skript?",
+      "answer": "Rigidní narativ, silná kontrola členů, izolace, centralizovaná autorita a omezení autonomie."
+    },
+    {
+      "question": "Jaký typický vývoj destruktivní sekty popisují skripta?",
+      "answer": "Vznik autority či vůdce, nábor, izolace, indoktrinace a eskalace kontroly nebo zneužívání."
+    },
+    {
+      "question": "Proč může být potřeba sounáležitosti zranitelností vůči sektám?",
+      "answer": "Přijetí ve skupině poskytuje pocit bezpečí; podmínění tohoto přijetí poslušností zvyšuje závislost a strach z vyloučení."
+    },
+    {
+      "question": "Kdo vytvořil BITE model?",
+      "answer": "Steve Hassan, odborník zabývající se destruktivními kulty a bývalý člen hnutí múnistů."
+    },
+    {
+      "question": "Jaké čtyři dimenze zahrnuje BITE model?",
+      "answer": "Behavior (chování), Information (informace), Thought (myšlení), Emotion (emoce)."
+    },
+    {
+      "question": "Co označuje Behavior v BITE modelu?",
+      "answer": "Kontrolu chování prostřednictvím režimu, pravidel, rituálů, sankcí a omezování kontaktů."
+    },
+    {
+      "question": "Co označuje Information v BITE modelu?",
+      "answer": "Kontrolu informačních zdrojů, cenzuru, selektivní vzdělávání a zákaz alternativních informací."
+    },
+    {
+      "question": "Co označuje Thought v BITE modelu?",
+      "answer": "Kontrolu myšlení prostřednictvím dogmat, zákazu pochybností a černobílého rozdělení na „my“ a „oni“."
+    },
+    {
+      "question": "Co označuje Emotion v BITE modelu?",
+      "answer": "Kontrolu emocí prostřednictvím viny, hanby, strachu a potlačování autentického prožívání."
+    },
+    {
+      "question": "Jak se v BITE modelu liší zdravá a nezdravá skupinová dynamika?",
+      "answer": "Zdravá podporuje dobrovolnost, pluralitu zdrojů, pochybování a autentické emoce; nezdravá vynucuje poslušnost, izolaci, dogmata a emoční kontrolu."
+    },
+    {
+      "question": "Jaké varovné signály destruktivní skupiny uvádějí skripta?",
+      "answer": "Strach z odchodu, výlučná pravda, zákaz alternativních zdrojů, trestání pochybností a silná dichotomie „my vs. oni“."
+    },
+    {
+      "question": "Jak destruktivní skupiny narušují autonomii z pohledu Maslowovy pyramidy?",
+      "answer": "Bezpečí a sounáležitost podmiňují loajalitou; autonomii a seberealizaci nahrazují poslušností či vyšším posláním."
+    },
+    {
+      "question": "Jaký význam má obnovení nezávislých sociálních kontaktů při opouštění destruktivní skupiny?",
+      "answer": "Pomáhá přerušit nepřetržitý vliv skupiny, obnovit důvěru, přístup k různým informacím a schopnost kriticky hodnotit její narativ."
+    },
+    {
+      "question": "Jak mohou algoritmy platforem zesilovat mechanismy BITE?",
+      "answer": "Zvýhodňováním emočně nabitého obsahu, opakovanou expozicí, uzavíráním informačního prostředí a odměňováním skupinové loajality."
+    },
+    {
+      "question": "Co je epistemická izolace či epistemický uzávěr?",
+      "answer": "Omezení přístupu k alternativním zdrojům a způsobům poznávání, které může nastat i bez fyzického oddělení od společnosti."
+    },
+    {
+      "question": "Co je manosféra podle skript?",
+      "answer": "Volná síť online komunit zaměřených na mužskou identitu, zejména v opozici vůči feminismu a genderové rovnosti."
+    },
+    {
+      "question": "Jakou funkci mají „red pill“, „blue pill“ a „black pill“ v manosféře podle skript?",
+      "answer": "Slouží jako symbolické rámce údajného prohlédnutí či přijetí určitého světonázoru a jako součást skupinové identity."
+    },
+    {
+      "question": "Co je QAnon?",
+      "answer": "Konspirační hnutí vzniklé na anonymních fórech, jehož komunita společně interpretuje kryptické zprávy (Q-drops) a rozvíjí konspirační narativ."
+    },
+    {
+      "question": "Jaký psychologický mechanismus podporuje kolektivní dešifrování Q-drops?",
+      "answer": "Apofenie – hledání smysluplných vzorců v nejasných či náhodných datech – spolu s odměnami za účast ve skupině."
+    },
+    {
+      "question": "Co je hashtag hijacking?",
+      "answer": "Přesměrování významu nebo pozornosti spojené s existujícím hashtagem na jinou agendu."
+    },
+    {
+      "question": "Jaký příklad nábožensko-konspiračního hnutí uvádějí skripta?",
+      "answer": "Alatra / Tvořivá společnost; skripta analyzují její ezoterické a konspirační narativy, vypůjčenou legitimitu a projevy BITE."
+    },
+    {
+      "question": "Co je vypůjčená legitimita v kontextu vlivových hnutí?",
+      "answer": "Vytváření dojmu podpory či odbornosti pomocí asociace s autoritami, institucemi nebo oficiálními prostory, aniž by nutně existovalo skutečné schválení."
+    },
+    {
+      "question": "Jaké tři druhy propagandy rozlišují skripta podle zdroje a pravdivosti?",
+      "answer": "Bílá: deklarovaný zdroj a ověřitelná fakta. Šedá: nejasný zdroj a selektivní fakta. Černá: falešné zdroje, lži či dehumanizace."
+    },
+    {
+      "question": "Jaký je rozdíl mezi kauzálním a konstitutivním hate speech v pojetí skript?",
+      "answer": "Kauzální je adresný útok na jednotlivce; konstitutivní působí na celou skupinu tím, že mění společenské podmínky jejího postavení."
+    },
+    {
+      "question": "Co je dehumanizace?",
+      "answer": "Upírání lidskosti nebo lidské důstojnosti lidem či skupinám, například jejich přirovnáváním ke škůdcům; může normalizovat nepřátelství a násilí."
+    },
+    {
+      "question": "Jakou lekci uvádějí skripta na příkladu Rohingů v Myanmaru?",
+      "answer": "Selhání lokální moderace a algoritmické šíření dehumanizujícího obsahu může prohlubovat vážné společenské škody."
+    },
+    {
+      "question": "Jaké korektivy proti eskalaci dehumanizujícího obsahu uvádějí skripta?",
+      "answer": "Kontextovou a vícejazyčnou detekci, omezení algoritmického zesílení, varování, zpoždění šíření a circuit breakers."
+    },
+    {
+      "question": "Co je metakognice jako prevence skupinové manipulace?",
+      "answer": "Vědomé sledování a zpochybňování vlastních myšlenkových postupů a narativů."
+    },
+    {
+      "question": "Jaký komunikační přístup doporučují skripta při rozhovoru s člověkem uzavřeným v konspirační komunitě?",
+      "answer": "Budovat vztah a důvěru namísto snahy vyhrát argument, klást otázky, hledat společná ověřitelná fakta a postupovat trpělivě."
+    },
+    {
+      "question": "Jaké čtyři stupně spektra politické komunikace uvádějí skripta?",
+      "answer": "Strategická komunikace → politický marketing → populismus → státní propaganda a dezinformace."
+    },
+    {
+      "question": "Co je strategická komunikace v pojetí skript?",
+      "answer": "Transparentní vysvětlování hodnot, vizí a kroků organizace nebo státu s cílem informovat a budovat důvěru."
+    },
+    {
+      "question": "Co je politický marketing?",
+      "answer": "Komunikace usilující o podporu kandidáta či strany, která kombinuje argumentaci s emocemi, hesly a přísliby."
+    },
+    {
+      "question": "Jaká je ústřední dichotomie populismu?",
+      "answer": "Rozdělení společnosti na údajně čistý lid a zkorumpované elity; často doprovázené mobilizací proti definovanému nepříteli."
+    },
+    {
+      "question": "Co je cílem totalitní propagandy z hlediska epistemologie?",
+      "answer": "Měnit způsob, jakým lidé poznávají a interpretují svět, omezovat jejich kritické myšlení a autonomii a udržovat moc režimu."
+    },
+    {
+      "question": "Kdo byl Edward Bernays?",
+      "answer": "Průkopník moderních public relations, synovec Sigmunda Freuda, který aplikoval poznatky psychologie a zkušenosti z válečné propagandy na komerční a politickou komunikaci."
+    },
+    {
+      "question": "Co znamená Bernaysův koncept engineering of consent?",
+      "answer": "Inženýrství souhlasu – cílené formování veřejného mínění prostřednictvím psychologických mechanismů a kulturního kontextu."
+    },
+    {
+      "question": "Co ilustruje Bernaysova kampaň Torches of Freedom z roku 1929?",
+      "answer": "Spojení komerčního produktu (cigaret) se symbolikou ženské emancipace místo pouhé reklamy na produkt."
+    },
+    {
+      "question": "Jaké mechanismy totalitní kontroly ilustruje Orwellův román 1984?",
+      "answer": "Totální dohled, přepisování historie, propagandistická hesla, kolektivní rituály nenávisti a snahu ovládnout myšlení jednotlivce."
+    },
+    {
+      "question": "Jakou funkci má Ministerstvo pravdy v románu 1984?",
+      "answer": "Přepisuje historické záznamy podle aktuální linie Strany a ničí možnost nezávisle ověřovat realitu."
+    },
+    {
+      "question": "Jakou funkci má dvouminutovka nenávisti v románu 1984?",
+      "answer": "Usměrňuje frustraci k definovanému nepříteli a upevňuje skupinovou loajalitu kolektivním prožitkem."
+    },
+    {
+      "question": "Kdo napsal esej Moc bezmocných a co ilustruje příklad zelináře?",
+      "answer": "Václav Havel. Zelinář vystavuje režimní heslo ze strachu a konformity, i když mu nevěří; taková pasivní participace udržuje systém v chodu."
+    },
+    {
+      "question": "Co je ideologická subverze?",
+      "answer": "Dlouhodobý rozvrat společnosti zevnitř prostřednictvím narušování důvěry, sdíleného poznání a schopnosti nalézt konsenzus."
+    },
+    {
+      "question": "Kdo ve skriptech popisuje sovětskou ideologickou subverzi?",
+      "answer": "Jurij Bezmenov, bývalý pracovník sovětského systému propagandy a zpravodajství."
+    },
+    {
+      "question": "Jaké dva hlavní cíle ideologické subverze uvádějí skripta podle Bezmenova?",
+      "answer": "Narušit schopnost rozlišovat pravdu a lež a paralyzovat schopnost společnosti nalézt konsenzus."
+    },
+    {
+      "question": "Co je hybridní válka?",
+      "answer": "Kombinace vojenských a nevojenských prostředků konfliktu, například informačních operací, ekonomického nátlaku a kybernetických útoků."
+    },
+    {
+      "question": "Jaký princip skripta spojují s tzv. Gerasimovovou doktrínou?",
+      "answer": "Důraz na nevojenské nástroje v moderním konfliktu a dlouhodobé oslabování protivníka; skripta uvádějí poměr nevojenských a vojenských prostředků 4:1 jako součást tohoto pojetí."
+    },
+    {
+      "question": "Jaké dva hlavní kroky má playbook demontáže demokracie podle skript?",
+      "answer": "Ovládnutí informačního prostoru a následné využívání informační nadvlády k propagandě a oslabování politické soutěže."
+    },
+    {
+      "question": "Jaké mechanismy oslabování nezávislých médií uvádějí skripta jako varovné znaky demokratického úpadku?",
+      "answer": "Politické ovládnutí veřejnoprávních médií, ekonomický tlak na soukromá média, jejich převzetí spřízněnými vlastníky a vznik provládního mediálního ekosystému."
+    },
+    {
+      "question": "Co je hybridní režim v kontextu demontáže demokracie?",
+      "answer": "Režim zachovávající formální demokratické instituce a volby, avšak s nerovnou politickou soutěží, koncentrací moci a oslabenou opozicí."
+    },
+    {
+      "question": "Co byla operace INFEKTION?",
+      "answer": "Sovětská dezinformační kampaň z 80. let šířící nepravdivé tvrzení o laboratorním původu HIV spojeném s CIA."
+    },
+    {
+      "question": "Jaký příklad informačních operací v českém prostředí analyzují skripta?",
+      "answer": "Debatu o plánovaném americkém radaru v Brdech v letech 2008–2009; skripta ji interpretují jako příklad ovlivňování veřejného mínění a politického rozhodování."
+    },
+    {
+      "question": "Jaké moderní technologie mohou podle skript posilovat autoritářskou kontrolu?",
+      "answer": "Personalizace a mikrotargeting na sociálních sítích, generativní AI a syntetický obsah a technologie digitálního dohledu."
+    }
+  ]
+}

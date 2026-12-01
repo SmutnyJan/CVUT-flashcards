@@ -61,6 +61,12 @@ h2 { margin: 5px 0 0; font-size: clamp(17px, 2.5vw, 21px); letter-spacing: -.03e
 .image-preview img { display: block; max-width: 100%; max-height: min(56vh, 600px); height: auto; width: auto; object-fit: contain; box-shadow: 0 3px 13px #1d20300a; background: white; -webkit-user-drag: none; -webkit-touch-callout: none; }
 .zoom-hint { position: absolute; right: 12px; bottom: 12px; background: #fff; box-shadow: 0 3px 10px #1f244018; color: #68728f; padding: 8px 10px; border-radius: 9px; font-size: 11px; font-weight: 750; display: inline-flex; gap: 7px; align-items: center; }
 .zoom-hint svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.text-panel { display: flex; flex-direction: column; justify-content: center; gap: 14px; min-height: 220px; padding: 34px 30px; border: 1px dashed #e5e6f0; border-radius: 14px; background: #fafbfe; text-align: center; }
+.text-question, .text-answer { margin: 0; color: var(--ink); line-height: 1.45; white-space: pre-line; overflow-wrap: anywhere; }
+.text-question { font-size: clamp(18px, 2.4vw, 23px); font-weight: 700; letter-spacing: -.01em; }
+.text-answer { display: none; font-size: clamp(16px, 2.1vw, 20px); font-weight: 600; }
+.flashcard.is-revealed .text-question { padding-bottom: 14px; border-bottom: 1px dashed #dfe2ee; color: #626a80; font-size: 13px; font-weight: 650; letter-spacing: 0; }
+.flashcard.is-revealed .text-answer { display: block; }
 .card-bottomline { display: flex; justify-content: space-between; gap: 14px; color: #9198ab; font-size: 12px; padding-top: 19px; line-height: 1.5; }
 .card-image-tip { white-space: nowrap; }
 .study-controls { display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 13px; margin: 20px 0 26px; }
@@ -129,6 +135,7 @@ kbd { margin-left: auto; color: #dedcff; border: 1px solid #8985f0; border-radiu
   .side-badge { padding: 7px 8px; font-size: 9px; }
   .image-preview { padding: 17px 8px 44px; min-height: 125px; border-radius: 11px; }
   .image-preview img { max-height: min(58svh, 600px); }
+  .text-panel { min-height: 160px; padding: 24px 14px; }
   .card-bottomline { padding-top: 14px; font-size: 11px; }
   .card-image-tip { display: none; }
   .study-controls { margin: 13px 0 24px; gap: 9px; }
